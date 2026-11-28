@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-28T11:15:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "moto-recuperada-centro-tres-aprehendidos-20261128",
+  "titulo": "Recuperaron una moto sustraída en el centro y la Justicia Juvenil interviene",
+  "bajada": "Un procedimiento policial permitió recuperar el vehículo y aprehender a tres adolescentes investigados por la sustracción.",
+  "categoria": "recuperados",
+  "texto": "Una motocicleta denunciada como sustraída en el sector de Corrientes al 2200 fue recuperada por la Policía de Mar del Plata, según información difundida este sábado 28 de noviembre. Los efectivos interceptaron el vehículo en las inmediaciones de Buenos Aires y Brown y aprehendieron a tres adolescentes.\n\nLa Fiscalía de Responsabilidad Penal Juvenil N.º 2 intervino y dispuso las actuaciones correspondientes. La recuperación del rodado no implica que exista una condena contra los investigados. Las publicaciones consultadas no precisan la hora exacta de la sustracción ni confirman que la devolución al propietario ya se haya concretado.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas, 28/11",
+      "url": "https://www.infobrisas.com/noticias/2026/11/28/116343-recuperaron-una-motocicleta-robada-en-el-centro-y-aprehendieron-a-tres-adolescentes"
+    },
+    {
+      "nombre": "QZ Noticias, 28/11",
+      "url": "https://www.qznoticias.com/policiales/robos-de-motos-frustrados-tres-adolescentes-y-un-joven-fueron-aprehendidos"
+    }
+  ]
+},
+{
   "fecha": "2026-11-28T04:19:03-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
