@@ -4,6 +4,31 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-28T13:15:06-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "punta-mogotes-moto-recuperada-tentativa-20261128",
+  "titulo": "Punta Mogotes: un vecino recuperó su moto y un sospechoso quedó aprehendido",
+  "bajada": "La Fiscalía de Flagrancia investiga un intento de sustracción de una motocicleta en el sector de Benito Lynch.",
+  "categoria": "seguridad",
+  "texto": "Un nuevo episodio de inseguridad vinculado a motocicletas fue difundido este sábado 28 de noviembre en Punta Mogotes. Según el relato del propietario reproducido por medios locales, el vehículo fue recuperado después de que advirtiera una presunta sustracción en la vía pública. La Policía intervino y aprehendió a un hombre tras ser retenido por el damnificado.\n\nLa fiscalía investiga el episodio como tentativa de robo agravado de un vehículo estacionado en la calle. No se informó una condena ni se conoce la versión del investigado. Las fuentes no precisan la hora exacta del hecho. Ante situaciones similares, se recomienda evitar enfrentamientos y comunicarse con el 911.",
+  "fuentes": [
+    {
+      "nombre": "El Marplatense, 28/11",
+      "url": "https://www.elmarplatense.com/intento-llevarse-una-moto-en-punta-mogotes-y-la-victima-lo-redujo-hasta-que-llego-la-policia"
+    },
+    {
+      "nombre": "QZ Noticias, 28/11",
+      "url": "https://www.qznoticias.com/policiales/robos-de-motos-frustrados-tres-adolescentes-y-un-joven-fueron-aprehendidos"
+    },
+    {
+      "nombre": "Noticias Mar del Plata, 28/11",
+      "url": "https://noticiasmardelplata.com/quiso-robarse-una-moto-pero-lo-descubrio-el-dueno-y-lo-retuvo-hasta-la-llegada-de-la-policia/"
+    }
+  ]
+},
+{
   "fecha": "2026-11-28T11:15:00-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
