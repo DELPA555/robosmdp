@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-28T17:15:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "guemes-hurto-comercio-cuatro-imputadas-20261128",
+  "titulo": "Güemes: recuperaron mercadería de un comercio y cuatro imputadas quedaron en libertad",
+  "bajada": "La Fiscalía de Flagrancia abrió una investigación por tentativa de hurto tras un procedimiento policial en el corredor comercial.",
+  "categoria": "comerciantes",
+  "texto": "Un comercio de Güemes al 3000 fue escenario de un procedimiento policial este sábado 28 de noviembre. Cuatro mujeres fueron aprehendidas bajo sospecha de haber intentado sustraer productos del establecimiento. Los artículos recuperados, entre ellos ropa y accesorios, fueron devueltos al negocio, según los reportes locales.\n\nLa Fiscalía de Flagrancia dispuso la notificación de las imputadas y su posterior libertad. La investigación sigue abierta y cuenta con registros de videovigilancia. La decisión no equivale a una absolución ni acredita responsabilidad penal. No se conoce la versión de las investigadas.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas, 28/11",
+      "url": "https://www.infobrisas.com/noticias/2026/11/28/116334-atrapan-a-cuatro-mecheras-tras-un-intento-de-robo-en-un-local-de-gemes"
+    },
+    {
+      "nombre": "Radio 10, 28/11",
+      "url": "https://radio10mardelplata.com.ar/aprehendieron-a-cuatro-mujeres-acusadas-de-robar-mercaderia-en-un-comercio-de-guemes/"
+    }
+  ]
+},
+{
+  "fecha": "2026-11-28T17:15:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "centro-dos-comercios-hurtos-prefectura-20261128",
+  "titulo": "Dos comercios del centro afectados por hurtos: investigan a una pareja",
+  "bajada": "Prefectura intervino en dos episodios comerciales y la fiscalía dispuso el traslado de las personas aprehendidas.",
+  "categoria": "comerciantes",
+  "texto": "Dos establecimientos del centro marplatense quedaron vinculados a una investigación por presuntos hurtos difundida este sábado 28 de noviembre. Los episodios se registraron en la calle San Martín y en el sector de Rivadavia y Santiago del Estero. Personal de Prefectura aprehendió a dos personas y secuestró diversos productos.\n\nLa Fiscalía de Flagrancia ordenó el traslado de los investigados a unidades penitenciarias, según los medios consultados. Los registros de cámaras forman parte de los elementos de investigación. No se informó una sentencia ni se conoce la versión de los sospechosos. Para los comercios afectados, conservar las grabaciones y formalizar la denuncia permite aportar evidencia a la causa.",
+  "fuentes": [
+    {
+      "nombre": "0223, 28/11",
+      "url": "https://www.0223.com.ar/nota/2026-11-28-11-26-0-insolito-robo-en-el-centro-entre-el-botin-habia-un-paquete-de-gomitas"
+    },
+    {
+      "nombre": "QZ Noticias, 28/11",
+      "url": "https://www.qznoticias.com/policiales/los-mecheros-a-full-seis-personas-detenidas-por-robos-en-tres-comercios"
+    }
+  ]
+}, 
+{
   "fecha": "2026-11-28T13:15:06-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
