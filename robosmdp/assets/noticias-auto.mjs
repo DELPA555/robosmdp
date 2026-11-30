@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-30T02:13:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "documentos",
+  "imagen": "",
+  "id": "patrulla-municipal-compra-diez-motos-decreto-2236-20261130",
+  "titulo": "Patrulla Municipal: autorizan la compra directa de diez motos para prevención",
+  "bajada": "El decreto 2236/26 identifica al proveedor y las unidades. El monto informado asciende a $117.890.000.",
+  "categoria": "investigaciones",
+  "texto": "El Boletín Oficial Municipal del 25 de noviembre publicó el extracto del decreto 2236/26, fechado el 20 de noviembre, que autoriza adquirir diez motocicletas Honda XR300L a Jorguamar SRL. Según la investigación publicada por Qué Digital el domingo 29, la operación alcanza $117.890.000 e incluye patentamiento, traslado y seguro.\n\nEl medio informó que dos llamados licitatorios no prosperaron y que la administración comparó tres presupuestos antes de optar por la contratación directa. El importe representa unos $6 millones adicionales respecto de la estimación original informada. La compra directa no acredita por sí sola una irregularidad. Para evaluar su impacto preventivo resta conocer el cronograma de entrega, la puesta en servicio y los criterios de asignación de las unidades.",
+  "fuentes": [
+    {
+      "nombre": "SIBOM — Decreto 2236/26",
+      "url": "https://sibom.slyt.gba.gob.ar/bulletins/16194/contents/2475467"
+    },
+    {
+      "nombre": "Qué Digital — investigación del 29/11",
+      "url": "https://quedigital.com.ar/politica/el-municipio-compro-de-manera-directa-diez-motos-para-seguridad/"
+    }
+  ]
+},
+{
   "fecha": "2026-11-30T00:16:48-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
