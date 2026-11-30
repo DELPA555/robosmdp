@@ -4,6 +4,40 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-30T00:16:48-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "las-heras-herido-disparo-20261129",
+  "titulo": "Investigan una agresión con arma de fuego en el barrio Las Heras",
+  "bajada": "Un hombre de 30 años ingresó al hospital público durante la madrugada del domingo y quedó internado.",
+  "categoria": "seguridad",
+  "texto": "La madrugada del 29 de noviembre dejó un herido de bala en Las Heras. Según información oficial recogida por 0223, el hombre llegó al Hospital Interzonal General de Agudos en un automóvil particular desde el sector de William Morris y Reforma Universitaria.\n\nLa hipótesis inicial apunta a una pelea en la vía pública. Intervino el destacamento policial del hospital y la Comisaría Decimosexta quedó a cargo de las actuaciones. La información difundida el domingo no precisó detenciones ni un diagnóstico actualizado. El caso no fue presentado como un robo.",
+  "fuentes": [
+    {
+      "nombre": "0223 — información oficial, 29/11",
+      "url": "https://www.0223.com.ar/nota/2026-11-29-13-4-0-se-peleo-en-la-calle-le-pegaron-un-tiro-y-termino-en-el-hospital"
+    }
+  ]
+},
+{
+  "fecha": "2026-11-30T00:16:48-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "ameghino-reclamos-prevencion-alumbrado-20261129",
+  "titulo": "Ameghino pide reforzar la prevención y recuperar el alumbrado barrial",
+  "bajada": "La sociedad de fomento reclama coordinación policial y atención municipal a problemas de infraestructura.",
+  "categoria": "comunidad",
+  "texto": "La seguridad barrial volvió a integrar la agenda de la Sociedad de Fomento de Florentino Ameghino. Su presidente, Rubén Pereyra, explicó en una entrevista con El Marplatense publicada el domingo 29 de noviembre que la institución sufrió semanas atrás la sustracción de su medidor de gas.\n\nEl dirigente solicitó coordinación entre fuerzas de seguridad y reuniones con autoridades. También señaló deficiencias de iluminación y pidió controles de velocidad en el acceso por Ruta 226. Se trata de reclamos de la entidad vecinal, no de una medición oficial del delito. No consta una respuesta municipal específica en la fuente consultada.",
+  "fuentes": [
+    {
+      "nombre": "El Marplatense — entrevista a la sociedad de fomento, 29/11",
+      "url": "https://www.elmarplatense.com/los-reclamos-del-barrio-ameghino-la-gente-cree-que-la-solucion-la-tenemos-toda-nosotros"
+    }
+  ]
+},
+{
   "fecha": "2026-11-28T17:15:00-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
