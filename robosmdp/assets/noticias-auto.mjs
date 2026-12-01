@@ -4,6 +4,86 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-30T22:10:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "pueyrredon-recupero-auto-taller-20261130",
+  "titulo": "Barrio Pueyrredón: recuperaron un auto sustraído y clausuraron un taller",
+  "bajada": "Una inspección policial permitió localizar un Fiat 147 buscado por hurto y secuestrar piezas del vehículo.",
+  "categoria": "recuperados",
+  "texto": "Un control de talleres en el barrio Pueyrredón permitió localizar un automóvil que tenía un pedido de secuestro vigente. El procedimiento, difundido el 30 de noviembre, estuvo a cargo de efectivos de la Comisaría Decimosexta y del Comando de Patrullas Sur, en el sector de Calabria y Namuncurá.\n\nSegún la información policial recogida por medios locales, también se encontraron piezas del rodado dentro del establecimiento. La fiscalía especializada en delitos contra la propiedad automotor dispuso actuaciones por presunto encubrimiento, el secuestro de elementos y la clausura del taller. No se informó una condena ni se conoce la versión del responsable. La fecha de la sustracción original no fue precisada.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 30/11",
+      "url": "https://www.0223.com.ar/nota/2026-11-30-16-42-0-clausuraron-un-taller-donde-encontraron-un-147-robado"
+    },
+    {
+      "nombre": "Radio Brisas — 30/11",
+      "url": "https://www.infobrisas.com/noticias/2026/11/30/116541-realizaban-una-inspeccion-en-talleres-y-descubrieron-un-fiat-147-robado"
+    }
+  ]
+},
+{
+  "fecha": "2026-11-30T22:10:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "alfar-auto-identificaciones-irregulares-20261130",
+  "titulo": "Alfar: un vehículo quedó bajo peritaje por irregularidades en su identificación",
+  "bajada": "Dos hombres fueron notificados de una investigación judicial y recuperaron la libertad tras el procedimiento.",
+  "categoria": "seguridad",
+  "texto": "La investigación de delitos contra la propiedad automotor en la zona sur sumó un procedimiento en Alfar, difundido este lunes 30 de noviembre. En las inmediaciones de Santa María de Oro y Toscana, la policía detectó que un automóvil llevaba una matrícula correspondiente a otro rodado y presentaba inconsistencias en sus identificaciones.\n\nLa fiscalía especializada ordenó avanzar con las actuaciones y el vehículo quedó retenido para su examen. Los dos ocupantes fueron notificados de la causa y liberados. Aunque el automóvil había sido señalado en investigaciones anteriores, no se ha acreditado públicamente la responsabilidad de los ocupantes en otros hechos. No se conoce su versión.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas — 30/11",
+      "url": "https://www.infobrisas.com/noticias/2026/11/30/116547-dos-hombres-aprehendidos-por-circular-en-un-auto-con-patente-y-chasis-adulterados"
+    },
+    {
+      "nombre": "Radio 10 — 30/11",
+      "url": "https://radio10mardelplata.com.ar/circulaban-con-una-patente-de-otro-vehiculo-y-numeros-adulterados-dos-hombres-fueron-aprehendidos-en-alfar/"
+    }
+  ]
+},
+{
+  "fecha": "2026-11-30T22:10:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "alem-tentativa-defraudacion-comercio-20261130",
+  "titulo": "Un comercio de Alem alertó por una presunta maniobra con tarjetas ajenas",
+  "bajada": "Prefectura intervino tras un aviso al 911 y la fiscalía abrió una causa por tentativa de defraudación.",
+  "categoria": "comerciantes",
+  "texto": "Una alerta originada en un kiosco de Alem y Quintana motivó una intervención de Prefectura Naval Argentina, conocida públicamente el 30 de noviembre. Según los reportes del procedimiento, un hombre habría intentado efectuar una compra con medios de pago pertenecientes a otra persona.\n\nLos agentes lo identificaron en el sector de Alem y Paso y secuestraron tarjetas y documentación de un tercero. La fiscalía dispuso notificarlo de una causa por tentativa de defraudación y luego quedó en libertad. No se informó cómo obtuvo los elementos ni se conoce su versión. Para los comercios, el episodio recuerda la importancia de seguir los protocolos de validación de pagos y alertar ante operaciones sospechosas.",
+  "fuentes": [
+    {
+      "nombre": "QZ Noticias — 30/11",
+      "url": "https://www.qznoticias.com/policiales/intento-comprar-con-tarjetas-y-documentacion-ajenas-pero-fue-aprehendido"
+    },
+    {
+      "nombre": "Radio 10 — 30/11",
+      "url": "https://radio10mardelplata.com.ar/intento-pagar-una-compra-con-tarjetas-y-documentos-de-otra-persona-fue-aprehendido/"
+    }
+  ]
+},
+{
+  "fecha": "2026-11-30T22:10:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "centro-moto-recuperada-san-martin-20261130",
+  "titulo": "Recuperaron una motocicleta sustraída en el centro marplatense",
+  "bajada": "Un aviso de un transeúnte permitió una intervención policial; el sospechoso recibió asistencia hospitalaria.",
+  "categoria": "recuperados",
+  "texto": "Una motocicleta estacionada en San Martín al 2400 fue recuperada tras un episodio difundido por 0223 durante la mañana del 30 de noviembre. De acuerdo con la información policial publicada, un transeúnte alertó a un efectivo que se encontraba fuera de servicio sobre la presunta sustracción.\n\nEl hombre investigado sufrió una caída y fue atendido por el SAME antes de ser trasladado al hospital. La Fiscalía de Flagrancia dispuso su aprehensión y posterior alojamiento en Batán. El vehículo fue recuperado. No se informó una sentencia ni se conoce la versión del imputado. El aviso ciudadano fue relevante para la intervención; ante un hecho similar corresponde llamar al 911 y evitar exponerse.",
+  "fuentes": [
+    {
+      "nombre": "0223 — información policial, 30/11",
+      "url": "https://www.0223.com.ar/nota/2026-11-30-9-51-0-robo-una-moto-choco-y-termino-en-el-hospital"
+    }
+  ]
+}, 
+{
   "fecha": "2026-11-30T02:13:00-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "documentos",
