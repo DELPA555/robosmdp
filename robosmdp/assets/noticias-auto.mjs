@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-11-30T23:15:41-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "playa-los-lobos-autopsia-investigacion-20261130",
+  "titulo": "Playa Los Lobos: la autopsia aporta un dato clave y la Justicia mantiene abierta la investigación",
+  "bajada": "El examen forense determinó la causa de muerte de una bebé, pero todavía no se estableció cómo ocurrió.",
+  "categoria": "justicia",
+  "texto": "La investigación por el fallecimiento de una bebé hallada el viernes 27 de noviembre en Playa Los Lobos incorporó un resultado forense difundido entre el domingo y el lunes. Según La Capital, citada por la agencia DIB, y la cobertura de TN, el examen determinó que la muerte se produjo por asfixia, sin precisar su mecanismo.\n\nLa fiscalía de Miramar mantiene abiertas las hipótesis de un accidente y de una eventual intervención de terceros. Un adulto permanece detenido e imputado por abandono de persona seguido de muerte. No existe una sentencia informada ni corresponde atribuirle la muerte como un hecho probado. Otros menores quedaron bajo protección de las autoridades. La investigación deberá esclarecer las circunstancias del fallecimiento.",
+  "fuentes": [
+    {
+      "nombre": "Agencia DIB — 29/11",
+      "url": "https://dib.com.ar/policiales/mar-del-plata-la-autopsia-la-beba-hallada-sepultada-no-revelo-la-mecanica-del-fallecimiento-n57641"
+    },
+    {
+      "nombre": "TN — 30/11",
+      "url": "https://tn.com.ar/policiales/2026/11/30/la-autopsia-revelo-que-la-beba-enterrada-en-mar-del-plata-habia-sido-asfixiada-las-hipotesis-que-investiga-la-justicia/"
+    }
+  ]
+},
+{
+  "fecha": "2026-11-30T23:15:41-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "unmdp-amenaza-investigacion-dolores-20261130",
+  "titulo": "Avanza la investigación por la amenaza que obligó a evacuar la Universidad Nacional",
+  "bajada": "La Policía Federal identificó a un sospechoso en Dolores y secuestró dispositivos para la investigación judicial.",
+  "categoria": "justicia",
+  "texto": "La investigación federal por la amenaza recibida por la Universidad Nacional de Mar del Plata el 7 de octubre registró una novedad comunicada el 30 de noviembre. El Ministerio de Seguridad Nacional informó que se identificó a un sospechoso en Dolores a partir de tareas de investigación informática.\n\nDurante un allanamiento se secuestraron dispositivos electrónicos. La causa investiga una posible intimidación pública, vinculada con el episodio que obligó a evacuar el complejo universitario. La información difundida no equivale a una declaración de culpabilidad ni confirma una condena. No se conoce públicamente la versión del investigado.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — 30/11",
+      "url": "https://www.lacapitalmdp.com/identificaron-en-dolores-al-hombre-que-habria-enviado-la-amenaza-de-bomba-a-la-unmdp/"
+    },
+    {
+      "nombre": "Punto Noticias — 30/11",
+      "url": "https://puntonoticias.com/amenaza-de-bomba-en-unmdp-allanan-un-domicilio-en-la-ciudad-de-dolores/"
+    }
+  ]
+},
+{
   "fecha": "2026-11-30T22:10:42-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
