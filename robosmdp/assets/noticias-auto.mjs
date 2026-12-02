@@ -4,6 +4,44 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-02T12:19:20-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "autodromo-recupero-moto-octubre-20261202",
+  "titulo": "Autódromo: localizaron una motocicleta buscada desde octubre",
+  "bajada": "Un control policial del lunes permitió recuperar un rodado denunciado como robado dos meses antes.",
+  "categoria": "recuperados",
+  "texto": "El lunes 30 de noviembre, efectivos del Grupo de Prevención Motorizada interceptaron una motocicleta en San Salvador y San Francisco Javier. La consulta registral permitió establecer que existía una orden de secuestro vinculada con una denuncia del 3 de octubre.\n\nLa Fiscalía de Flagrancia dispuso actuaciones por encubrimiento respecto del conductor y su traslado a una unidad penitenciaria de Batán. Los reportes publicados el 1 de diciembre no acreditan que haya participado del robo original ni confirman la devolución del vehículo a su dueño. La causa continúa bajo intervención judicial.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 1/12",
+      "url": "https://www.0223.com.ar/nota/2026-12-1-10-8-0-andaba-en-una-moto-robada-por-el-barrio-autodromo"
+    },
+    {
+      "nombre": "El Marplatense — 1/12",
+      "url": "https://www.elmarplatense.com/recuperaron-una-moto-robada-y-aprehendieron-a-un-hombre-de-34-anos"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-02T12:19:20-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "alfar-reclamo-seguridad-luminarias-concejo-20261202",
+  "titulo": "Alfar: llega al Concejo un reclamo por seguridad y alumbrado",
+  "bajada": "Una presentación particular ingresó el 1 de diciembre y plantea también problemas de mantenimiento vial.",
+  "categoria": "comunidad",
+  "texto": "El registro oficial del Concejo Deliberante de General Pueyrredon incorporó el 1 de diciembre la nota 2026-N-169, referida a dificultades en el barrio Alfar. La presentación reúne planteos sobre seguridad, mantenimiento de calles y alumbrado público.\n\nEl ingreso administrativo permite constatar la existencia del reclamo, pero no acredita por sí mismo cada deficiencia denunciada. El listado público consultado no informa una respuesta municipal ni un cronograma de intervención. El seguimiento deberá establecer qué medidas se adoptan y qué áreas tienen responsabilidad sobre los trabajos solicitados.",
+  "fuentes": [
+    {
+      "nombre": "HCD — registro oficial de proyectos presentados, nota 2026-N-169",
+      "url": "https://concejomdp.gov.ar/expedientes/presentados.php"
+    }
+  ]
+}, 
+{
   "fecha": "2026-12-02T09:13:00-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
