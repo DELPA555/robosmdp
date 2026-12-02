@@ -4,6 +4,52 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-02T15:13:34-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "operativo-red-robo-automotor-20261202",
+  "titulo": "Golpe a una presunta red de robo automotor: 41 allanamientos y 24 detenidos",
+  "bajada": "La investigación dirigida desde Mar del Plata vincula a la organización investigada con más de 35 vehículos sustraídos.",
+  "categoria": "investigaciones",
+  "texto": "La Justicia bonaerense desplegó este miércoles 2 de diciembre una serie de procedimientos en distintas jurisdicciones para investigar una presunta red de sustracción y comercialización ilegal de automotores. Mar del Plata concentra 24 de los domicilios allanados. La Prefectura Naval intervino en las diligencias.\n\nEl balance preliminar difundido durante la tarde distingue 24 detenciones y una aprehensión. La investigación está a cargo de la Fiscalía General local y las medidas fueron ordenadas por el Juzgado de Garantías N.º 3. Se investiga tanto la sustracción de vehículos como su posterior circulación con identificaciones alteradas. Entre los elementos secuestrados hay rodados y documentación.\n\nLos procedimientos no equivalen a condenas. Queda por establecer la responsabilidad individual de los imputados y la situación de los vehículos recuperados. Para quienes compran usados, resulta fundamental verificar la documentación y el estado registral antes de concretar una operación.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 2/12",
+      "url": "https://www.0223.com.ar/nota/2026-12-2-13-24-0-megaoperativo-en-mar-del-plata-41-allanamientos-y-24-detenidos-por-una-banda-que-robaba-autos-a-mano-armada"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/desbaratan-banda-que-robaba-autos-a-mano-armada-y-los-vendia-con-documentacion-falsa/"
+    },
+    {
+      "nombre": "La Nueva",
+      "url": "https://www.lanueva.com/nota/2026-12-2-13-41-0-robo-de-autos-en-mar-del-plata-se-hicieron-allanamientos-en-bahia-y-la-region"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-02T15:13:34-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "detencion-investigacion-dos-asaltos-comercios-20261202",
+  "titulo": "Dos asaltos a comercios: quedó detenido un sospechoso investigado desde noviembre",
+  "bajada": "El hombre se presentó acompañado por su defensor en la Comisaría Cuarta tras las tareas policiales de búsqueda.",
+  "categoria": "seguridad",
+  "texto": "La investigación por dos episodios de robo agravado registrados el 14 de noviembre en comercios marplatenses tuvo una novedad difundida este miércoles 2 de diciembre. Un hombre de 26 años quedó detenido después de presentarse ante la Policía junto con su abogado.\n\nLa cobertura coincidente de dos medios locales indica que las tareas para localizarlo se habían intensificado. No se cuenta con una sentencia ni con una versión pública de la defensa sobre los hechos atribuidos. La detención constituye una medida dentro de la investigación, no una declaración de culpabilidad. El caso queda bajo seguimiento por su impacto sobre la seguridad comercial.",
+  "fuentes": [
+    {
+      "nombre": "El Marplatense",
+      "url": "https://www.elmarplatense.com/detuvieron-a-un-hombre-acusado-de-participar-en-dos-robos-a-comercios"
+    },
+    {
+      "nombre": "Radio 10 Mar del Plata",
+      "url": "https://radio10mardelplata.com.ar/detuvieron-a-un-hombre-de-26-anos-por-dos-robos-cometidos-en-mar-del-plata/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-02T12:19:20-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
