@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-02T09:13:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "pami-recetas-investigacion-federal-20261202",
+  "titulo": "Investigan el uso de datos de jubilados para retirar medicamentos del PAMI",
+  "bajada": "Tres causas federales derivaron en once allanamientos y cuatro detenciones el 1 de diciembre.",
+  "categoria": "investigaciones",
+  "texto": "La Unidad Fiscal Mar del Plata investiga tres presuntas maniobras de defraudación contra el PAMI. Los procedimientos del 1 de diciembre se extendieron a Rosario y el Gran Buenos Aires. Según la cobertura coincidente de medios locales, se habrían empleado datos de pacientes y médicos sin su autorización para obtener medicamentos financiados por el organismo.\n\nCuatro personas fueron detenidas y otras dos eran buscadas al difundirse los resultados. La Policía Federal secuestró dinero, vehículos y teléfonos. Una de las causas examina una posible participación interna. El monto del perjuicio todavía es preliminar y no se informó una condena. No se cuenta con la versión de las defensas.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — 1/12",
+      "url": "https://www.lacapitalmdp.com/cuatro-detenidos-y-dos-profugos-por-defraudacion-al-pami/"
+    },
+    {
+      "nombre": "Radio Brisas — 1/12",
+      "url": "https://www.infobrisas.com/noticias/2026/12/01/116688-detuvieron-a-cuatro-personas-por-una-estafa-a-pami-con-recetas-truchas"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-02T09:13:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "san-carlos-moto-secuestrada-choque-20261202",
+  "titulo": "San Carlos: un choque permitió localizar una moto denunciada como sustraída",
+  "bajada": "El vehículo tenía un pedido de secuestro desde octubre y quedó a disposición judicial.",
+  "categoria": "recuperados",
+  "texto": "El martes 1 de diciembre, un siniestro vial en Pringles y Olavarría permitió localizar una motocicleta Honda cuya sustracción había sido denunciada el 30 de octubre. El conductor, de 22 años, recibió asistencia del SAME y fue derivado al HIGA.\n\nSegún los reportes policiales difundidos por medios locales, la verificación registral confirmó que seguía vigente el pedido de secuestro. El joven quedó investigado por encubrimiento y recuperó la libertad por disposición fiscal. La moto quedó retenida judicialmente. No se informó que el conductor hubiera cometido el hurto original ni que el vehículo ya hubiera sido entregado a su propietario.",
+  "fuentes": [
+    {
+      "nombre": "Qué Digital — 1/12",
+      "url": "https://quedigital.com.ar/policiales/un-joven-resulto-herido-tras-el-choque-entre-una-moto-y-un-auto/"
+    },
+    {
+      "nombre": "Radio Brisas — 1/12",
+      "url": "https://www.infobrisas.com/noticias/2026/12/01/116691-choco-contra-un-auto-en-una-esquina-lo-llevaron-al-hospital-y-descubrieron-que-la-moto-era-robada"
+    }
+  ]
+},
+{
   "fecha": "2026-12-02T01:10:23-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
