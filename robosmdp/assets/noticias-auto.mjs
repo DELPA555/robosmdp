@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-02T01:10:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "investigacion-robo-desmalezadora-celulares-20261202",
+  "titulo": "Robo a un vecino mayor: siete teléfonos quedan bajo investigación",
+  "bajada": "Dos allanamientos permitieron identificar a personas investigadas por la sustracción de una herramienta.",
+  "categoria": "seguridad",
+  "texto": "Una denuncia por la sustracción de una desmalezadora a un vecino de 76 años, a mediados de noviembre, motivó nuevas medidas de investigación en Mar del Plata. El 1 de diciembre trascendió que personal de la Comisaría Decimoquinta realizó dos allanamientos en el sector de Gascón al 7600.\n\nLos investigadores identificaron a dos personas y secuestraron siete teléfonos para su análisis. La información disponible no confirma que se haya recuperado la herramienta ni que los investigados hayan sido condenados. Los peritajes deberán establecer si los dispositivos aportan pruebas relacionadas con el hecho denunciado.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 1 de diciembre",
+      "url": "https://www.0223.com.ar/nota/2026-12-1-14-45-0-que-no-se-corte-buscaban-una-desmalezadora-y-secuestraron-siete-celulares"
+    },
+    {
+      "nombre": "Radio 10 — 1 de diciembre",
+      "url": "https://radio10mardelplata.com.ar/dos-allanamientos-por-un-robo-agravado-secuestraron-siete-celulares-e-identificaron-a-dos-sospechosos/"
+    }
+  ]
+},
+{
   "fecha": "2026-11-30T23:15:41-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
