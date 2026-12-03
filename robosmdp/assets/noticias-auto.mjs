@@ -2378,5 +2378,30 @@ export const AUTOMATICAS = [
       "url": "https://radio10mardelplata.com.ar/dos-personas-fueron-aprehendidas-tras-ingresar-a-una-vivienda-y-amenazar-a-sus-moradores/"
     }
   ]
+},
+{
+  "fecha": "2026-12-03T11:15:33-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "guemes-violencia-alberti-alvear-20261203",
+  "titulo": "Violencia en Güemes: investigan una agresión que dejó a un joven herido",
+  "bajada": "El episodio ocurrió el 30 de noviembre en Alberti y Alvear. La Fiscalía abrió una causa por tentativa de homicidio.",
+  "categoria": "seguridad",
+  "texto": "Una confrontación en la zona comercial de Güemes terminó con un joven de 23 años herido de arma blanca el lunes 30 de noviembre. El episodio fue difundido por medios locales el 1 de diciembre. La asistencia sanitaria incluyó el traslado al Hospital Interzonal General de Agudos.\n\nLa intervención policial se produjo tras una alerta al 911. Tres hombres fueron reducidos, aunque las coberturas difieren sobre si quedaron detenidos. La Fiscalía N.º 5 investiga el episodio como tentativa de homicidio. No se ha establecido quién produjo la lesión ni se cuenta con una actualización oficial sobre la situación procesal de los involucrados.\n\nLa investigación deberá esclarecer el origen del conflicto y las responsabilidades individuales. Ante una emergencia en la vía pública, corresponde solicitar asistencia al 911 y evitar intervenir físicamente.",
+  "fuentes": [
+    {
+      "nombre": "Qué Digital",
+      "url": "https://quedigital.com.ar/policiales/apunalaron-a-un-joven-en-medio-de-una-pelea-en-alberti-y-alvear/"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/joven-fue-apunalado-durante-una-pelea-de-cuidacoches-en-la-zona-de-guemes/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-1-8-59-0-pelea-entre-cuidacoches-termino-con-un-apunalado"
+    }
+  ]
 }
 ];
