@@ -2497,5 +2497,30 @@ export const AUTOMATICAS = [
       "url": "https://concejo.mdp.gov.ar/prensa/gacetillas/gacetilla.php?id=3403"
     }
   ]
+},
+{
+  "fecha": "2026-12-04T04:11:32-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "malvinas-argentinas-taxi-recuperado-20261204",
+  "titulo": "Recuperaron un taxi sustraído en el barrio Malvinas Argentinas",
+  "bajada": "La Policía localizó el vehículo en Brandsen y Arturo Alió; un sospechoso quedó a disposición de la Justicia.",
+  "categoria": "recuperados",
+  "texto": "El jueves 3 de diciembre se conoció la recuperación de un automóvil afectado al servicio de taxis de Mar del Plata. El Comando de Patrullas Norte encontró el rodado en el barrio Malvinas Argentinas y aprehendió a un hombre que descendía de él.\n\nLa fiscalía de Flagrancia encuadró provisionalmente el caso como hurto agravado de un vehículo estacionado en la vía pública y ordenó el traslado del imputado a Batán. El procedimiento también incluyó el secuestro de dos teléfonos.\n\nLa recuperación del automóvil es una novedad relevante para el transporte local, aunque no se informó cuándo podrá volver a prestar servicio. La imputación no equivale a una condena.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 3/12",
+      "url": "https://www.0223.com.ar/nota/2026-12-3-17-17-0-robo-un-taxi-y-lo-detuvieron-cuando-lo-estaciono"
+    },
+    {
+      "nombre": "Radio Brisas — 3/12",
+      "url": "https://www.infobrisas.com/noticias/2026/12/03/116984-la-policia-recupero-un-taxi-que-habia-sido-robado"
+    },
+    {
+      "nombre": "Radio 10 — 3/12",
+      "url": "https://radio10mardelplata.com.ar/recuperaron-un-taxi-robado-y-detuvieron-a-un-hombre-de-38-anos/"
+    }
+  ]
 }
 ];
