@@ -2589,5 +2589,47 @@ export const AUTOMATICAS = [
       "url": "https://radio10mardelplata.com.ar/detuvieron-a-un-hombre-acusado-de-agredir-a-su-expareja-y-provocar-danos-en-una-vivienda-y-un-vehiculo/"
     }
   ]
+},
+{
+  "fecha": "2026-12-04T18:19:05-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "coaccion-vecino-seis-allanamientos-20261204",
+  "titulo": "Tres detenidos en una investigación por amenazas para expulsar a un vecino de su casa",
+  "bajada": "La DDI realizó seis allanamientos este viernes por orden judicial en una causa de coacción agravada.",
+  "categoria": "seguridad",
+  "texto": "Una denuncia por intimidaciones contra un vecino de Mar del Plata derivó el 4 de diciembre en seis procedimientos de la DDI y la detención de tres hombres. La investigación está a cargo de la UFI 7, conducida por Carlos María Russo.\n\nSegún los reportes policiales difundidos por Radio Brisas e Infobae, se investiga si las amenazas buscaban obligar al denunciante a dejar su vivienda. También se analiza un incendio anterior. Los agentes secuestraron teléfonos y municiones. No se conoce una versión pública de las defensas ni existe una condena informada. El caso plantea la necesidad de proteger al denunciante mientras se esclarecen los hechos.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/04/117047-seis-allanamientos-y-tres-detenidos-por-coaccion-agravada-en-mar-del-plata"
+    },
+    {
+      "nombre": "Infobae",
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/04/tres-hermanos-amenazaron-a-un-hombre-con-armas-de-fuego-para-que-abandone-su-casa-en-mar-del-plata-los-detuvieron/"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-04T18:19:05-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "tasas-seguridad-aval-preparatorio-20261204",
+  "titulo": "El Concejo avaló una suba de tasas con recursos adicionales prometidos para seguridad",
+  "bajada": "El esquema tributario de 2027 obtuvo aprobación preparatoria y deberá ratificarse el 18 de diciembre.",
+  "categoria": "ciudad",
+  "texto": "El Concejo Deliberante aprobó el 4 de diciembre el esquema fiscal e impositivo que prevé nueve puntos adicionales a la inflación. El oficialismo y sus aliados respaldaron la propuesta, mientras que los bloques opositores cuestionaron el impacto sobre los contribuyentes.\n\nEl concejal Fernando Muro estimó que el incremento aportaría entre ocho y nueve mil millones de pesos adicionales a seguridad. Se trata de una proyección y no de recursos ya ejecutados. También sostuvo que las alícuotas de Seguridad e Higiene permanecerán sin cambios. La ratificación definitiva está prevista para el 18 de diciembre. El seguimiento de Robos MDP deberá distinguir recaudación efectiva, contrataciones y resultados de prevención.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/el-concejo-aprobo-la-suba-de-tasas-sera-de-9-puntos-por-encima-de-la-inflacion/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-4-12-56-0-muro-destaco-que-el-aumento-de-tasas-se-destinara-fuertemente-a-la-seguridad-es-la-principal-preocupacion-de-los-marplatenses"
+    }
+  ]
 }
 ];
