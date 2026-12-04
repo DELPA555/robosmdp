@@ -2547,5 +2547,47 @@ export const AUTOMATICAS = [
       "url": "https://noticiasmardelplata.com/armados-le-robaron-la-moto-a-un-repartidor-pero-la-recuperaron-minutos-despues/"
     }
   ]
+},
+{
+  "fecha": "2026-12-04T08:11:15-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "batan-cantera-investigacion-explotacion-laboral-20261204",
+  "titulo": "Batán: la Justicia Federal investiga una denuncia de explotación laboral",
+  "bajada": "Dos allanamientos permitieron avanzar en una causa iniciada en agosto por presunta trata de personas.",
+  "categoria": "justicia",
+  "texto": "La investigación federal por una denuncia de explotación laboral en Batán avanzó con dos allanamientos, según información difundida el 3 de diciembre. La Policía Federal intervino en una cantera ladrillera y en otro inmueble vinculado con la pesquisa.\n\nPersonal especializado entrevistó a trabajadores del establecimiento. Dos hombres fueron notificados de la existencia de la causa y permanecen a disposición judicial sin restricciones de libertad, según los reportes consultados.\n\nLa denuncia motivó una investigación por presunta trata con fines de explotación laboral. No se ha acreditado públicamente una condena ni se conoce una versión de los investigados. El seguimiento deberá determinar las condiciones de trabajo y las medidas de protección que correspondan.",
+  "fuentes": [
+    {
+      "nombre": "Qué Digital — 3/12",
+      "url": "https://quedigital.com.ar/policiales/allanaron-una-cantera-de-batan-por-una-denuncia-de-explotacion-laboral/"
+    },
+    {
+      "nombre": "Radio Brisas — 3/12",
+      "url": "https://www.infobrisas.com/noticias/2026/12/03/116870-allanaron-una-cantera-ladrillera-en-batan-por-presunta-explotacion-laboral"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-04T08:11:15-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "violencia-familiar-detencion-colon-champagnat-20261204",
+  "titulo": "Violencia familiar: detuvieron a un hombre investigado por agresiones y amenazas",
+  "bajada": "La intervención policial se concretó en Colón y Champagnat, bajo intervención de la fiscalía especializada.",
+  "categoria": "justicia",
+  "texto": "Una investigación por violencia familiar derivó el jueves 3 de diciembre en la detención de un hombre en Mar del Plata. Se le atribuyen agresiones contra su expareja y la pareja actual de ella, además de daños materiales.\n\nLa Policía analizó registros de video durante la pesquisa y concretó la detención en inmediaciones de Colón y Champagnat. La fiscalía especializada dispuso su traslado al complejo penitenciario de Batán. Un teléfono quedó secuestrado para su análisis.\n\nLas actuaciones incluyen lesiones y amenazas. La detención no constituye una condena y no se conoce una versión pública de la defensa. Se omiten datos que puedan identificar a las personas afectadas.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 3/12",
+      "url": "https://www.0223.com.ar/nota/2026-12-3-19-22-0-agredio-a-la-ex-a-la-nueva-pareja-rompio-un-auto-y-dano-la-casa"
+    },
+    {
+      "nombre": "Radio 10 — 3/12",
+      "url": "https://radio10mardelplata.com.ar/detuvieron-a-un-hombre-acusado-de-agredir-a-su-expareja-y-provocar-danos-en-una-vivienda-y-un-vehiculo/"
+    }
+  ]
 }
 ];
