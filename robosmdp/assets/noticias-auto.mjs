@@ -2522,5 +2522,30 @@ export const AUTOMATICAS = [
       "url": "https://radio10mardelplata.com.ar/recuperaron-un-taxi-robado-y-detuvieron-a-un-hombre-de-38-anos/"
     }
   ]
+},
+{
+  "fecha": "2026-12-04T07:11:21-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "jorge-newbery-asalto-repartidor-moto-recuperada-20261204",
+  "titulo": "Jorge Newbery: recuperaron la moto de un repartidor asaltado durante una entrega",
+  "bajada": "El trabajador denunció que dos personas lo interceptaron en Ecuador y Falucho. La Policía encontró el vehículo poco después.",
+  "categoria": "seguridad",
+  "texto": "Un trabajador de reparto sufrió un robo mientras realizaba una entrega en Jorge Newbery, según información policial difundida el miércoles 2 de diciembre. La víctima denunció que dos personas que circulaban en moto lo abordaron en Ecuador y Falucho y que una de ellas lo amenazó con un arma de fuego.\n\nEl Comando de Patrullas localizó el vehículo sustraído en calle Belgrano, entre República Árabe Siria y Canadá. Las fuentes consultadas no informaron detenciones por este episodio. La búsqueda de los responsables continuaba al momento de esas publicaciones.\n\nEl recupero no elimina el riesgo que enfrentan quienes dependen de su vehículo para trabajar. Esta nota recoge un hecho difundido el 2 de diciembre, no un nuevo asalto ocurrido hoy.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 2/12",
+      "url": "https://www.0223.com.ar/nota/2026-12-2-9-40-0-le-robaron-a-mano-armada-la-moto-a-un-repartidor"
+    },
+    {
+      "nombre": "Radio 10 — 2/12",
+      "url": "https://radio10mardelplata.com.ar/asaltaron-a-un-repartidor-y-le-robaron-la-moto-fue-recuperada-minutos-despues/"
+    },
+    {
+      "nombre": "Noticias Mar del Plata — 2/12",
+      "url": "https://noticiasmardelplata.com/armados-le-robaron-la-moto-a-un-repartidor-pero-la-recuperaron-minutos-despues/"
+    }
+  ]
 }
 ];
