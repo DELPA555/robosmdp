@@ -2404,4 +2404,98 @@ export const AUTOMATICAS = [
     }
   ]
 }
+,
+{
+  "fecha": "2026-12-04T00:18:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "fray-luis-beltran-homicidio-investigacion-20261204",
+  "titulo": "Investigan un homicidio en la zona norte de Mar del Plata",
+  "bajada": "Un hombre murió tras una agresión a tiros el jueves 3 de diciembre en el sector de Fray Luis Beltrán.",
+  "categoria": "seguridad",
+  "texto": "La muerte de un hombre en el barrio Fray Luis Beltrán motivó una investigación penal durante la tarde del jueves 3 de diciembre. El episodio fue informado por 0223 a partir de consultas con fuentes oficiales.\n\nPersonal de la Policía Científica y de la comisaría con jurisdicción en el sector intervino en las actuaciones. La fiscalía de turno recibió el caso. El posible móvil del ataque sigue bajo investigación y no corresponde presentar ninguna hipótesis como un hecho demostrado. Al momento de la cobertura citada no se habían informado detenciones.",
+  "fuentes": [
+    {
+      "nombre": "0223 — 3/12",
+      "url": "https://www.0223.com.ar/nota/2026-12-3-15-44-0-asesinan-de-varios-disparos-a-un-hombre-investigan-si-fue-un-ajuste-de-cuentas"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-04T00:18:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "camet-asalto-almacen-nuevas-detenciones-20261204",
+  "titulo": "Camet: dos nuevas detenciones por el asalto a un almacén de octubre",
+  "bajada": "La investigación del robo del 15 de octubre avanzó con dos allanamientos realizados el 3 de diciembre.",
+  "categoria": "justicia",
+  "texto": "La investigación por el asalto a un comercio de Félix U. Camet registró un avance el jueves 3 de diciembre. Dos personas fueron detenidas por su presunta participación en el episodio del 15 de octubre, que afectó a un almacén de la zona de Monte Olivia.\n\nLa DDI realizó las diligencias con intervención de la Fiscalía N.º 14. Ya existía una detención anterior relacionada con el mismo expediente. Las fuentes informaron la sustracción de dinero y mercadería. Las nuevas medidas no constituyen una condena y todavía corresponde determinar las responsabilidades individuales. No se dispone de una versión pública de las defensas.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/cayeron-otros-dos-sospechosos-por-el-asalto-a-mano-armada-a-un-almacen/"
+    },
+    {
+      "nombre": "QZ Noticias",
+      "url": "https://www.qznoticias.com/policiales/detuvieron-a-dos-acusados-por-el-violento-robo-a-un-almacen-del-barrio-felix-u-camet"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-04T00:18:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "chauvin-hurto-documentacion-vehicular-20261204",
+  "titulo": "Chauvin: investigan la sustracción de documentación de un automóvil",
+  "bajada": "Una intervención policial en Corrientes y Avellaneda derivó en actuaciones por hurto.",
+  "categoria": "seguridad",
+  "texto": "El 3 de diciembre se difundió un procedimiento policial en Chauvin relacionado con la presunta sustracción de documentación de un automóvil estacionado. Según Radio Brisas, personal del Comando de Patrullas aprehendió a un hombre y secuestró otros documentos y tarjetas bancarias.\n\nLa Fiscalía de Flagrancia dispuso actuaciones por hurto. La procedencia de los demás elementos todavía debe esclarecerse: su hallazgo no permite atribuir otros delitos al investigado. Se recomienda evitar dejar documentación innecesaria dentro de vehículos estacionados.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/03/116882-detuvieron-a-un-joven-de-25-anos-tras-sustraer-documentacion-de-un-vehiculo"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-04T00:18:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "dos-recuperos-motos-180-peralta-ramos-20261204",
+  "titulo": "Dos controles policiales permitieron localizar motocicletas buscadas por la Justicia",
+  "bajada": "Los procedimientos difundidos el 3 de diciembre corresponden a dos vehículos y actuaciones independientes.",
+  "categoria": "recuperados",
+  "texto": "Dos intervenciones policiales difundidas el jueves permitieron localizar motocicletas con pedidos de secuestro. Una ocurrió en avenida 180 y Juan B. Justo; la otra, en Eduardo Peralta Ramos y Fortunato de la Plaza.\n\nEn el segundo caso, la orden de secuestro estaba vigente desde diciembre de 2024. La Fiscalía de Flagrancia intervino en ambos procedimientos. Las actuaciones no demuestran que los conductores hayan cometido los robos originales. Tampoco se informó si los vehículos fueron restituidos a sus propietarios.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/aprehendieron-a-un-hombre-que-circulaba-en-una-moto-robada/"
+    },
+    {
+      "nombre": "Noticias Mar del Plata",
+      "url": "https://noticiasmardelplata.com/intento-escapar-en-una-moto-robada-agredio-a-la-policia-y-termino-aprehendido/"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-04T00:18:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "hcd-protocolos-com-robo-automotor-20261204",
+  "titulo": "El Concejo busca conocer los protocolos del COM ante robos automotores",
+  "bajada": "La Comisión de Seguridad incluyó el expediente 1690/26 en su agenda del jueves 3 de diciembre.",
+  "categoria": "comunidad",
+  "texto": "La Comisión de Seguridad Pública del Concejo Deliberante de General Pueyrredon incluyó en su orden del día una iniciativa para solicitar información al Ejecutivo sobre la respuesta municipal ante denuncias de robo automotor recibidas por el 911.\n\nEl expediente 1690/26 apunta al funcionamiento del sistema multiagencia del Centro de Operaciones y Monitoreo. La información podría contribuir a evaluar la coordinación institucional y la respuesta ante estos delitos. La inclusión del proyecto en el temario no implica su aprobación ni acredita fallas en el servicio.",
+  "fuentes": [
+    {
+      "nombre": "HCD — gacetilla oficial 3/12",
+      "url": "https://concejo.mdp.gov.ar/prensa/gacetillas/gacetilla.php?id=3403"
+    }
+  ]
+}
 ];
