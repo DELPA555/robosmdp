@@ -2631,5 +2631,26 @@ export const AUTOMATICAS = [
       "url": "https://www.0223.com.ar/nota/2026-12-4-12-56-0-muro-destaco-que-el-aumento-de-tasas-se-destinara-fuertemente-a-la-seguridad-es-la-principal-preocupacion-de-los-marplatenses"
     }
   ]
+},
+{
+  "fecha": "2026-12-06T05:16:56-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "parque-camet-autoparte-secuestrada-20261206",
+  "titulo": "Parque Camet: la búsqueda de una camioneta abrió otra pista por robo automotor",
+  "bajada": "La Policía halló una pieza de otro vehículo con pedido de secuestro durante una diligencia judicial.",
+  "categoria": "seguridad",
+  "texto": "Una camioneta sustraída el viernes 4 de diciembre motivó una investigación de la Comisaría Decimotercera en Parque Camet. Los resultados del allanamiento se conocieron el sábado 5: entre los elementos incautados había una pieza de un automóvil denunciado como robado.\n\nLa Fiscalía dispuso que el imputado por encubrimiento y una presunta infracción a la legislación de estupefacientes permaneciera en libertad. La investigación continúa y no existe una condena informada. Las publicaciones consultadas tampoco confirman que la camioneta buscada haya sido recuperada.\n\nEl hallazgo abre una línea de investigación sobre la procedencia de la autoparte, sin que por ahora pueda establecerse públicamente una conexión entre ambos robos.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — 5/12",
+      "url": "https://www.lacapitalmdp.com/un-allanamiento-por-el-robo-de-una-camioneta-termino-con-el-secuestro-de-autopartes-y-drogas/"
+    },
+    {
+      "nombre": "El Marplatense — 5/12",
+      "url": "https://www.elmarplatense.com/allanaron-un-domicilio-por-el-robo-de-una-camioneta-y-secuestraron-autopartes-y-plantas-de-marihuana"
+    }
+  ]
 }
 ];
