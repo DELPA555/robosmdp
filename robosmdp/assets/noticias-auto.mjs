@@ -4,6 +4,25 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "tres-vehiculos-recuperados-brandsen-226-prefectura-20261206",
+  "titulo": "Brandsen y 226: Robos MDP y Prefectura Naval Argentina recuperaron tres vehículos robados",
+  "bajada": "La información aportada por vecinos, la búsqueda con drones y la inmediata respuesta de Prefectura permitieron localizar tres rodados sustraídos en Mar del Plata.",
+  "categoria": "recuperados",
+  "fecha": "2026-12-06T12:47:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "/assets/noticias/recuperados-brandsen-226-20261206.webp",
+  "alt_imagen": "Los dos Peugeot 208 y la RAM Rampage localizados en inmediaciones de Brandsen y 226, Mar del Plata.",
+  "credito_imagen": "Registro fotográfico del hallazgo aportado a Robos MDP. Imagen recortada y optimizada para la web.",
+  "texto": "Tres vehículos que habían sido sustraídos en distintos puntos de Mar del Plata fueron recuperados este domingo 6 de diciembre en inmediaciones de Brandsen y 226, como resultado de la colaboración entre la comunidad de Robos MDP y Prefectura Naval Argentina.\n\nLa búsqueda comenzó a partir de información aportada por vecinos, quienes alertaron a integrantes de la comunidad sobre el posible lugar donde permanecían ocultos los rodados. El equipo de Robos MDP realizó tareas de localización mediante drones y, tras detectar los vehículos, dio aviso a Prefectura Naval Argentina.\n\nUna respuesta inmediata de Prefectura Naval Argentina\n\nLa fuerza federal respondió rápidamente al aviso y desplazó personal al lugar, donde se concretó la recuperación de los tres vehículos. Desde Robos MDP destacamos la predisposición, el profesionalismo y el compromiso del personal de Prefectura, con el que nuestra comunidad mantiene una colaboración habitual en la localización de vehículos sustraídos. Su rápida intervención fue fundamental para concretar este resultado.\n\nLos tres vehículos recuperados\n\nUna camioneta RAM Rampage y un Peugeot 208 rojo habían sido sustraídos durante la noche del sábado 5 de diciembre en jurisdicción de la Comisaría Sexta. El tercer rodado, un Peugeot 208 gris, había sido sustraído en jurisdicción de la Comisaría Decimosegunda. Los tres fueron localizados en el mismo lugar.\n\nEl valor de una comunidad organizada\n\nEl resultado pone de relieve la importancia de la información ciudadana, el uso responsable de herramientas tecnológicas y la coordinación con las autoridades. Cada dato que aporta un vecino puede contribuir a una búsqueda, siempre que se canalice de forma segura y sin exponerse a situaciones de riesgo.\n\nRobos MDP agradece a los vecinos que brindaron información, a sus colaboradores y, especialmente, al personal de Prefectura Naval Argentina por su rápida y efectiva actuación. La seguridad requiere una respuesta coordinada: cuando la comunidad se involucra y las fuerzas de seguridad responden, los resultados hablan por sí solos.\n\nLa información de esta nota surge del propio equipo de Robos MDP y del registro fotográfico aportado a nuestra redacción. Al momento de publicar, no contamos con información sobre eventuales detenciones ni sobre la entrega formal de los rodados a sus propietarios.",
+  "fuentes": [
+    {
+      "nombre": "Robos MDP — información y registro fotográfico de su equipo; canal oficial",
+      "url": "https://www.instagram.com/robos.mdp/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-02T15:13:34-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
