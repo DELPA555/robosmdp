@@ -2671,5 +2671,68 @@ export const AUTOMATICAS = [
       "url": "https://www.elmarplatense.com/allanaron-un-domicilio-por-el-robo-de-una-camioneta-y-secuestraron-autopartes-y-plantas-de-marihuana"
     }
   ]
+},
+{
+  "id": "plaza-mitre-asalto-callejero-20261208",
+  "titulo": "Plaza Mitre: un asalto callejero terminó con tres aprehensiones",
+  "bajada": "La investigación policial permitió recuperar una prenda sustraída a dos jóvenes en el centro marplatense.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-09T05:18:46-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El martes 8 de diciembre, dos jóvenes denunciaron un robo en las inmediaciones de Plaza Mitre, sobre Hipólito Yrigoyen. Según la información policial difundida por medios locales, también hubo un intento de sustraer una bicicleta.\n\nEl análisis de cámaras permitió localizar a tres personas investigadas y recuperar una campera. Intervino la Justicia juvenil debido a la participación presunta de una persona menor de edad. Las aprehensiones no constituyen condenas. No se informó si las víctimas sufrieron lesiones.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-8-17-37-0-detuvieron-a-dos-hombres-y-una-adolescente-por-un-robo-en-la-zona-de-plaza-mitre"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/08/117470-tres-aprehendidos-por-un-robo-en-la-zona-de-la-plaza-mitre"
+    }
+  ]
+},
+{
+  "id": "chapadmalal-escruche-investigacion-20261208",
+  "titulo": "Chapadmalal: las cámaras vecinales aportaron pistas sobre un robo domiciliario",
+  "bajada": "Dos hombres quedaron a disposición judicial tras una investigación iniciada por la denuncia de una víctima.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-09T05:18:46-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El 8 de diciembre se conocieron los resultados de una investigación por un robo en una vivienda de San Eduardo de Chapadmalal. La víctima entregó registros de seguridad de vecinos que permitieron orientar las actuaciones del Destacamento Marquesado.\n\nLa Policía aprehendió a dos hombres, uno señalado como posible participante del robo y otro que registraba una orden de captura previa. La fiscalía dispuso actuaciones por robo agravado y su traslado a Batán. La responsabilidad individual deberá establecerse judicialmente. No se informó la recuperación de los bienes sustraídos.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/dos-hombres-aprehendidos-por-un-robo-en-una-vivienda-de-chapadmalal-uno-tenia-pedido-de-captura/"
+    },
+    {
+      "nombre": "El Marplatense",
+      "url": "https://www.elmarplatense.com/dos-hombres-fueron-aprehendidos-por-un-robo-en-una-vivienda-de-chapadmalal"
+    }
+  ]
+},
+{
+  "id": "robo-domiciliario-fournier-20261208",
+  "titulo": "Recuperaron pertenencias tras una intervención policial en una vivienda",
+  "bajada": "La Justicia juvenil intervino en un caso de presunto robo domiciliario conocido el martes 8 de diciembre.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-09T05:18:46-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un procedimiento policial en la zona de Tripulantes del Fournier permitió recuperar pertenencias denunciadas como sustraídas de una vivienda el martes 8 de diciembre. De acuerdo con los reportes policiales publicados por medios locales, dos adolescentes fueron aprehendidos dentro de la propiedad.\n\nTambién se incautaron herramientas cuya posible utilización en el ingreso será materia de investigación. El fuero juvenil dispuso el traslado de ambos a un centro especializado de Batán. Se preservan sus identidades y la dirección particular de la víctima. No existe una sentencia informada.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/dos-adolescentes-entraron-a-robar-a-una-casa-tienen-13-y-14-anos/"
+    },
+    {
+      "nombre": "El Marplatense",
+      "url": "https://www.elmarplatense.com/aprehendieron-a-dos-adolescentes-por-un-robo-en-una-vivienda"
+    }
+  ]
 }
 ];
