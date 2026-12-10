@@ -4,6 +4,31 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "colon-mitre-publicidad-camaras-20261210",
+  "titulo": "Colón y Mitre: para vender publicidad fueron rápidos, ¿y las cámaras prometidas?",
+  "bajada": "A 344 días del anuncio municipal, la pantalla comercial funciona y el registro fotográfico del 10 de diciembre no permite identificar las cámaras de vigilancia prometidas.",
+  "categoria": "investigaciones",
+  "fecha": "2026-12-10T07:30:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El 31 de diciembre de 2025, la Secretaría de Seguridad anunció que el pórtico de avenida Colón y Mitre incorporaría cámaras con inteligencia artificial vinculadas al Centro de Operaciones y Monitoreo (COM). El secretario Rodrigo Goncalvez explicó que permitirían mejorar la identificación de vehículos y personas y contribuir a la prevención del delito.\n\nHoy, 10 de diciembre de 2026, a 344 días del anuncio, una fotografía aportada a Robos MDP muestra la pantalla publicitaria en funcionamiento. En la vista registrada no se distinguen las cámaras prometidas. La imagen por sí sola no permite descartar equipamiento fuera de cuadro ni certificar su estado operativo.\n\nEl 3 de mayo de 2026, La Tecla Mar del Plata ya había señalado la ausencia visible del equipamiento de vigilancia. Por otra parte, Qué Digital informó que la estructura forma parte de una concesión publicitaria adjudicada en junio de 2025 mediante el Decreto 1309/25. El objeto comercial de la concesión debe distinguirse del anuncio municipal de seguridad.\n\nDesde Robos MDP pedimos que el Ejecutivo informe la fecha de instalación y puesta en funcionamiento de las cámaras, el presupuesto destinado al equipamiento y los ingresos municipales derivados de la concesión. No contamos con una respuesta oficial actualizada ni con un plazo específico acreditado para las cámaras. Queda abierta la posibilidad de incorporar la versión municipal.\n\nLa publicidad ya funciona. Los vecinos merecen conocer cuándo podrán contar con el sistema de seguridad anunciado.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — anuncio municipal del 31/12/2025",
+      "url": "https://www.lacapitalmdp.com/instalaran-nueva-barrera-de-camaras-de-vigilancia-en-colon-y-mitre/"
+    },
+    {
+      "nombre": "La Tecla — seguimiento del 3/5/2026",
+      "url": "https://www.lateclamardelplata.com.ar/63332-la-barra-y-la-publicidad-estan-y-las-camaras"
+    },
+    {
+      "nombre": "Qué Digital — antecedentes de la concesión",
+      "url": "https://quedigital.com.ar/sociedad/instalan-grandes-estructuras-de-publicidad-en-la-calle-y-les-agregaran-camaras-del-com/"
+    }
+  ]
+},
+{
   "id": "puerto-robo-vivienda-tres-aprehendidos-20261209",
   "titulo": "Barrio Puerto: recuperaron pertenencias tras un robo domiciliario",
   "bajada": "Tres hombres quedaron a disposición de la Justicia luego de una intervención policial en la zona de calle Bermejo.",
