@@ -4,6 +4,65 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "puerto-robo-vivienda-tres-aprehendidos-20261209",
+  "titulo": "Barrio Puerto: recuperaron pertenencias tras un robo domiciliario",
+  "bajada": "Tres hombres quedaron a disposición de la Justicia luego de una intervención policial en la zona de calle Bermejo.",
+  "categoria": "seguridad",
+  "texto": "Un procedimiento policial en el barrio Puerto permitió recuperar objetos personales que habían sido sustraídos de una vivienda, según las coberturas difundidas el 9 de diciembre. Efectivos de la Comisaría Tercera y del Comando de Patrullas Sur interceptaron a tres hombres sospechados de participar en el hecho.\n\nLa Fiscalía de Flagrancia dispuso actuaciones por presunto robo agravado y el traslado de los aprehendidos a Batán. La investigación deberá establecer la responsabilidad individual de cada uno. La recuperación de los bienes no equivale a una sentencia.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/tres-hombres-fueron-detenidos-tras-ingresar-a-robar-a-una-vivienda-en-mar-del-plata/"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/entraron-a-robar-a-una-casa-del-puerto-y-fueron-detenidos/"
+    }
+  ],
+  "fecha": "2026-12-09T22:19:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "peralta-ramos-oeste-avance-investigacion-20261209",
+  "titulo": "Peralta Ramos Oeste: una detención tras el ataque a un vecino",
+  "bajada": "La investigación por la agresión del 7 de diciembre avanzó con un allanamiento y el secuestro de una motocicleta.",
+  "categoria": "seguridad",
+  "texto": "La causa por el ataque que dejó herido a un hombre en Bestoso y Vértiz el lunes 7 de diciembre registró un avance informado este miércoles. Personal de la Comisaría Tercera detuvo a un sospechoso durante un allanamiento.\n\nLa Fiscalía dispuso su traslado a Batán. También se incorporó una motocicleta a la investigación para determinar su eventual relación con el episodio. La medida no supone una condena y resta establecer judicialmente las circunstancias de la agresión.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/detuvieron-a-un-hombre-por-un-intento-de-homicidio-secuestraron-una-moto-y-municiones/"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/lo-atacaron-a-tiros-y-lo-hirieron-en-el-barrio-peralta-ramos-oeste/"
+    }
+  ],
+  "fecha": "2026-12-09T22:19:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "prefectura-investigacion-lavado-activos-20261209",
+  "titulo": "Investigación federal: secuestraron bienes por más de $406 millones",
+  "bajada": "Prefectura informó 22 allanamientos en Mar del Plata en el marco de una causa por presunto lavado de activos.",
+  "categoria": "justicia",
+  "texto": "El Ministerio de Seguridad Nacional difundió el 9 de diciembre el resultado de una investigación federal que incluyó 22 procedimientos en Mar del Plata. Las medidas alcanzaron distintos sectores de la ciudad y permitieron secuestrar vehículos, dinero y documentación, entre otros bienes.\n\nLa valuación oficial supera los 406 millones de pesos. Intervienen el Juzgado Federal N.º 3 y el Ministerio Público Fiscal Federal. El origen de los bienes y su eventual relación con los hechos investigados deberán determinarse en la causa. No se informó una sentencia condenatoria.",
+  "fuentes": [
+    {
+      "nombre": "Ministerio de Seguridad Nacional",
+      "url": "https://www.argentina.gob.ar/noticias/megaoperativo-de-prefectura-22-allanamientos-contra-el-lavado-de-activos-en-mar-del-plata"
+    }
+  ],
+  "fecha": "2026-12-09T22:19:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
   "id": "tres-vehiculos-recuperados-brandsen-226-prefectura-20261206",
   "titulo": "Brandsen y 226: Robos MDP y Prefectura Naval Argentina recuperaron tres vehículos robados",
   "bajada": "La información aportada por vecinos, la búsqueda con drones y la inmediata respuesta de Prefectura permitieron localizar tres rodados sustraídos en Mar del Plata.",
