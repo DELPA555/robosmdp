@@ -4,6 +4,90 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "libertad-asalto-avance-20261211",
+  "titulo": "Cuatro meses después del asalto de avenida Libertad, identificaron a otros dos sospechosos",
+  "bajada": "La investigación por el robo de dólares y pesos derivó en tres allanamientos y una detención en el fuero juvenil.",
+  "categoria": "justicia",
+  "fecha": "2026-12-11T16:10:30-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El 4 de agosto, un vecino denunció que le sustrajeron una mochila con 9.500 dólares, 800.000 pesos y un teléfono en avenida Libertad. Dos sospechosos habían sido aprehendidos tras el episodio. El 11 de diciembre se realizaron nuevos procedimientos luego de analizar registros de cámaras y testimonios.\n\nUn adolescente quedó detenido y otro joven fue notificado de la causa por robo agravado. La investigación continúa en el fuero juvenil. No se informó una sentencia ni la recuperación del dinero.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/detuvieron-a-un-motochorro-por-el-robo-de-casi-10-mil-dolares/"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/11/117867-atraparon-a-dos-jovenes-que-estaban-profugos-desde-agosto-por-una-entradera"
+    }
+  ]
+},
+{
+  "id": "pueyrredon-joven-baul-20261211",
+  "titulo": "Rescataron a un joven encerrado en un auto en el barrio General Pueyrredon",
+  "bajada": "Una alerta al 911 permitió la intervención policial; dos hombres fueron notificados de una causa judicial.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-11T16:10:30-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un joven de 20 años fue encontrado dentro del baúl de un automóvil en William Morris y Brumana, según las coberturas del 11 de diciembre. La víctima manifestó que había sufrido golpes y que los ocupantes del vehículo lo acusaban de sustraer una motocicleta.\n\nEl SAME acudió al lugar, aunque el joven no aceptó atención médica. La Fiscalía de Flagrancia dispuso notificar a dos hombres por averiguación de ilícito. La acusación de robo contra el joven no está acreditada y tampoco se informó una sentencia por la agresión.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/encontraron-a-un-joven-dentro-del-baul-de-un-auto-tras-una-persecucion/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-11-9-46-0-encontraron-a-un-hombre-adentro-de-un-baul-lo-habian-acusado-de-robo-golpeado-y-secuestrado"
+    }
+  ]
+},
+{
+  "id": "pasaje-evita-recupero-moto-20261211",
+  "titulo": "Pasaje Evita: una investigación por robo permitió recuperar una motocicleta",
+  "bajada": "Dos allanamientos aportaron elementos para una causa iniciada en octubre por la sustracción de un vehículo.",
+  "categoria": "recuperados",
+  "fecha": "2026-12-11T16:10:30-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "La Comisaría Decimosexta realizó dos procedimientos en el marco de una investigación por el asalto a una mujer en octubre. Según las coberturas publicadas el 11 de diciembre, en la zona de Pasaje Evita se encontró una motocicleta con pedido de secuestro, dos patentes denunciadas como robadas y documentación y componentes vehiculares.\n\nLa fiscalía ordenó preservar los elementos para la investigación. No había moradores en el inmueble donde se concretó el hallazgo y no se informaron detenciones allí. La procedencia de los restantes objetos deberá establecerse judicialmente.",
+  "fuentes": [
+    {
+      "nombre": "Noticias Mar del Plata",
+      "url": "https://noticiasmardelplata.com/video-allanamientos-tras-el-robo-de-una-moto-y-secuestro-de-armas-municiones-y-vehiculos/"
+    },
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/dos-allanamientos-por-el-robo-de-una-moto-secuestraron-armas-municiones-y-vehiculos-robados/"
+    }
+  ]
+},
+{
+  "id": "unzue-incidente-manifestacion-20261211",
+  "titulo": "Incidente con una motosierra durante una protesta frente al Unzué",
+  "bajada": "La Policía retiró a un hombre del lugar y medios informaron que una manifestante sufrió una lesión en la mano.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-11T16:10:30-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Durante la visita presidencial del 11 de diciembre se produjo un enfrentamiento en las inmediaciones del centro de formación del Unzué. Distintas coberturas coinciden en que un simpatizante del oficialismo llevó una motosierra a la concentración y que la Policía intervino tras una discusión con manifestantes.\n\nNoticias Argentinas informó que una mujer sufrió una lesión en una mano; TN señaló que todavía no se conocían las medidas judiciales adoptadas. No se dispone de una resolución judicial ni de la versión del hombre involucrado. El derecho a manifestarse pacíficamente debe preservarse con independencia de la posición política de los participantes.",
+  "fuentes": [
+    {
+      "nombre": "TN",
+      "url": "https://tn.com.ar/sociedad/2026/12/11/tension-en-mar-del-plata-detuvieron-a-un-militante-libertario-que-intento-prender-una-motosierra-en-la-previa-al-acto-de-milei/"
+    },
+    {
+      "nombre": "Noticias Argentinas",
+      "url": "https://noticiasargentinas.com/politica/incidentes-afuera-del-acto-de-milei-en-mar-del-plata-entre-un-hombre-con-una-motosierra-y-opositores_a6b1c29f907e95c9cb817fcf0?output=amp"
+    }
+  ]
+}, 
+{
   "id": "colon-mitre-publicidad-camaras-20261210",
   "titulo": "Colón y Mitre: para vender publicidad fueron rápidos, ¿y las cámaras prometidas?",
   "bajada": "A 344 días del anuncio municipal, la pantalla comercial funciona y el registro fotográfico del 10 de diciembre no permite identificar las cámaras de vigilancia prometidas.",
