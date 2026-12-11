@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "zacagnini-entradera-adultos-mayores-20261211",
+  "titulo": "Zacagnini: el aviso de vecinos permitió intervenir ante un asalto a dos adultos mayores",
+  "bajada": "Tres sospechosos quedaron detenidos y las víctimas fueron atendidas por el SAME tras sufrir lesiones.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-11T19:14:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Dos adultos mayores resultaron lesionados durante un robo denunciado en el barrio Zacagnini. Las coberturas de 0223 y Radio Brisas del 11 de diciembre coinciden en que la intervención comenzó por una alerta vecinal. La Policía interceptó a tres sospechosos cerca de Tejedor y Beltrán.\n\nEl SAME asistió a las víctimas, cuyas lesiones no comprometían su vida según la información difundida. La Fiscalía de Flagrancia abrió una causa por robo doblemente agravado. Los detenidos quedaron a disposición judicial. Se preserva el domicilio de las víctimas y no se informó una sentencia.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-11-17-9-0-detuvieron-a-tres-delincuentes-que-asaltaron-a-una-pareja-de-ancianos-en-su-casa"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/11/117891-tres-hombres-fueron-detenidos-tras-ingresar-a-una-vivienda-donde-habia-dos-adultos-mayores"
+    }
+  ]
+},
+{
+  "id": "dos-robos-autos-siete-allanamientos-20261211",
+  "titulo": "Dos robos de autos bajo investigación: siete allanamientos y un detenido",
+  "bajada": "Uno de los episodios dejó herido a un automovilista de 74 años; las actuaciones fueron difundidas el jueves.",
+  "categoria": "justicia",
+  "fecha": "2026-12-11T19:14:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Dos investigaciones por sustracción de automóviles motivaron siete allanamientos en Mar del Plata, informados el 10 de diciembre por 0223 y Radio 10. Una de las causas corresponde al robo de un Nissan en noviembre; la otra, al asalto en el que un hombre de 74 años sufrió una herida de bala y perdió su Mercedes-Benz.\n\nLos procedimientos terminaron con un detenido y cuatro personas notificadas en distintas actuaciones. Se incautaron componentes vehiculares y otros objetos para su análisis. No se informó la recuperación de ambos automóviles ni una sentencia. Las investigaciones siguen abiertas.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-10-16-34-0-robaron-un-nissan-y-un-mercedes-benz-un-aprehendido-tras-siete-allanamientos"
+    },
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/siete-allanamientos-por-robos-de-autos-en-mar-del-plata-un-detenido-y-elementos-secuestrados/"
+    }
+  ]
+},
+{
   "id": "libertad-asalto-avance-20261211",
   "titulo": "Cuatro meses después del asalto de avenida Libertad, identificaron a otros dos sospechosos",
   "bajada": "La investigación por el robo de dólares y pesos derivó en tres allanamientos y una detención en el fuero juvenil.",
