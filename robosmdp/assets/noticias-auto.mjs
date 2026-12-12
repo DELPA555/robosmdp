@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "los-olmos-escruche-recupero-20261212",
+  "titulo": "Los Olmos: recuperaron pertenencias tras una alerta vecinal por un robo",
+  "bajada": "La intervención policial derivó en dos aprehensiones y una investigación a cargo del fuero penal juvenil.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-12T00:16:07-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "La colaboración de un vecino permitió activar una intervención policial por un robo domiciliario en la zona de Los Olmos, informado el viernes 11 de diciembre. Los efectivos de la Comisaría Decimosexta recurrieron a registros de videovigilancia y localizaron a dos sospechosos cerca de Chile y Quintana.\n\nEntre los bienes recuperados había indumentaria y artículos electrónicos. La Fiscalía de Responsabilidad Penal Juvenil N.º 3 intervino porque uno de los aprehendidos es menor de edad. La responsabilidad de ambos deberá determinarse judicialmente. Ante situaciones similares, se recomienda alertar al 911 sin exponerse a confrontaciones.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/11/117897-rompieron-las-rejas-de-una-ventana-para-entrar-a-robar-dos-detenidos-y-objetos-recuperados"
+    },
+    {
+      "nombre": "QZ Noticias",
+      "url": "https://www.qznoticias.com/policiales/un-escruche-fallido-termino-con-un-mayor-y-un-menor-de-16-anos-detenidos"
+    }
+  ]
+},
+{
   "id": "zacagnini-entradera-adultos-mayores-20261211",
   "titulo": "Zacagnini: el aviso de vecinos permitió intervenir ante un asalto a dos adultos mayores",
   "bajada": "Tres sospechosos quedaron detenidos y las víctimas fueron atendidas por el SAME tras sufrir lesiones.",
