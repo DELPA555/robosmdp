@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "villa-primera-asalto-peaton-20261212",
+  "titulo": "Misiones y Maipú: un asalto callejero terminó con tres aprehendidos",
+  "bajada": "Un vecino denunció una agresión durante el robo de sus pertenencias y recuperó una prenda tras un procedimiento policial.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-12T01:18:53-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un episodio de violencia callejera registrado el miércoles 9 de diciembre en inmediaciones de Misiones y Maipú motivó una investigación de la Fiscalía N.º 6. El damnificado denunció que fue agredido y amenazado para quitarle sus pertenencias.\n\nSegún las coberturas publicadas el 10 de diciembre, la Policía realizó un allanamiento de urgencia y aprehendió a tres hombres. Una prenda reconocida por la víctima fue devuelta. No se informó si se recuperó la totalidad de lo denunciado como robado. La investigación continúa y las aprehensiones no implican una declaración de culpabilidad. Ante un asalto, la prioridad es preservar la integridad física y comunicar el hecho a las autoridades.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-10-10-7-0-violento-asalto-en-villa-primera-golpearon-y-amenazaron-con-un-cuchillo-a-un-hombre-para-robarle-una-campera"
+    },
+    {
+      "nombre": "Qué Digital",
+      "url": "https://quedigital.com.ar/policiales/asaltaron-a-un-hombre-lo-golpearon-y-lo-amenazaron-con-un-cuchillo/"
+    }
+  ]
+},
+{
   "id": "los-olmos-escruche-recupero-20261212",
   "titulo": "Los Olmos: recuperaron pertenencias tras una alerta vecinal por un robo",
   "bajada": "La intervención policial derivó en dos aprehensiones y una investigación a cargo del fuero penal juvenil.",
