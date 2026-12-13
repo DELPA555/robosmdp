@@ -4,6 +4,31 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "puerto-robo-pertenencias-camioneta-20261212",
+  "titulo": "Puerto: recuperaron pertenencias de una camioneta tras un operativo policial",
+  "bajada": "Tres hombres quedaron a disposición de la Justicia tras una intervención iniciada por las cámaras municipales.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-12T23:11:24-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un robo de objetos del interior de un vehículo estacionado en el sector de 12 de Octubre y Edison motivó un operativo policial en el Puerto, informado este sábado 12 de diciembre. El seguimiento del Centro de Operaciones y Monitoreo permitió localizar a tres sospechosos.\n\nEntre los bienes recuperados había ropa y una mochila escolar. La Fiscalía de Flagrancia ordenó devolver las pertenencias al damnificado y trasladar a los aprehendidos a Batán. También quedaron secuestrados un automóvil y dos inhibidores de señal. La procedencia de otros objetos está bajo investigación. No se ha acreditado una conexión con otros robos ni existe una condena informada.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/tres-hombres-fueron-aprehendidos-tras-robar-pertenencias-de-una-camioneta/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-12-10-44-0-robaron-una-camioneta-y-los-atraparon-con-inhibidores-de-senal-y-varios-objetos"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/12/117931-robaron-pertenencias-de-una-camioneta-escaparon-en-un-bora-y-terminaron-en-batan"
+    }
+  ]
+},
+{
   "id": "villa-primera-asalto-peaton-20261212",
   "titulo": "Misiones y Maipú: un asalto callejero terminó con tres aprehendidos",
   "bajada": "Un vecino denunció una agresión durante el robo de sus pertenencias y recuperó una prenda tras un procedimiento policial.",
