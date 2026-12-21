@@ -2760,7 +2760,7 @@ function renderLandMiniMap(){
   if(!G.miniMap||!G.miniLayer) return;
   G.miniLayer.clearLayers();
   pts.forEach(p=>L.circleMarker(p.c,{radius:5,color:'#fff',weight:1.5,opacity:.9,fillColor:p.color,fillOpacity:.85}).addTo(G.miniLayer));
-  try{ if(pts.length>1) G.miniMap.fitBounds(L.latLngBounds(pts.map(p=>p.c)),{padding:[26,26],maxZoom:14,animate:false}); }catch(e){}
+  try{ if(pts.length>1){ const q=(arr,f)=>{const a=[...arr].sort((x,y)=>x-y);return a[Math.min(a.length-1,Math.max(0,Math.round(f*(a.length-1))))];}; const la=pts.map(p=>p.c[0]),ln=pts.map(p=>p.c[1]); G.miniMap.fitBounds([[q(la,.06),q(ln,.06)],[q(la,.94),q(ln,.94)]],{padding:[30,30],maxZoom:14,animate:false}); } }catch(e){}
   try{ const lg=document.getElementById('land-minimap-legend'); if(lg){ const seen={}; combinedRecent(60,G.ltab||'robos').forEach(it=>{ if(getCoords(it.r)) seen[it.cat.label]=it.cat.color; }); lg.innerHTML=Object.entries(seen).slice(0,6).map(([l,c])=>'<span><i style="background:'+c+'"></i>'+esc(l)+'</span>').join(''); } }catch(e){}
   const cnt=document.getElementById('land-minimap-count'); if(cnt) cnt.textContent=pts.length;
   setTimeout(()=>{try{G.miniMap.invalidateSize();}catch(e){}},80);
