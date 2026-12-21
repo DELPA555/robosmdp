@@ -102,6 +102,13 @@ Usar este formato para cada entrada nueva:
 - Pendientes o riesgos:
 ```
 
+### 2026-12-21 — SA-02 Acceso oculto a super-admin y fix de borrado de colectas
+- Responsable: Claude Code.
+- Alcance: el triple toque (logo y pie) ahora abre `/super-admin.html` (antes `panel-organismos.html` / modal de login). En `super-admin.html` el botón Eliminar de colectas ya no inyecta el título en el `onclick` (un apóstrofe en el título rompía el botón); lee el título desde los datos cargados.
+- Archivos: `robosmdp/index.html`, `robosmdp/super-admin.html`.
+- Pruebas: revisión de código y reglas (`colectas` permite delete a admin). Sin prueba funcional en producción.
+- Estado de deploy: NO DESPLEGADO hasta merge. Los paneles viejos `panel-organismos.html` y `admin-colectas.html` siguen existiendo.
+
 ### 2026-12-21 — DON-01 Links de donación y alias de transferencia actualizados
 - Responsable: Claude Code.
 - Pedido y alcance: reemplazar los links de Mercado Pago ($1.000, $5.000, $10.000, sin monto y suscripción mensual) y mostrar solo titular "Iván Del Palacio" + alias `robosmdp.x` (sin CBU/CVU/CUIT).

@@ -689,7 +689,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
     var now=Date.now();
     taps=(now-last>2000)?1:taps+1;
     last=now;
-    if(taps>=3){taps=0;location.href='/panel-organismos.html';}
+    if(taps>=3){taps=0;location.href='/super-admin.html';}
   });
 })();
 </script>
@@ -3134,7 +3134,7 @@ function adminTap(){
   const now=Date.now();
   if(G.adminTaps===0||now-G.adminTapStart>600){ G.adminTaps=1; G.adminTapStart=now; return; }
   G.adminTaps++;
-  if(G.adminTaps>=3){ G.adminTaps=0; openLM(); }
+  if(G.adminTaps>=3){ G.adminTaps=0; location.href='/super-admin.html'; }
 }
 
 function openLM(){document.getElementById('login-m').style.display='flex';}

@@ -1010,7 +1010,7 @@ function colSaRenderLista(){
       '<div class="col-actions">'+
         '<button class="btn btn-accent" onclick="colSaAbrirDet(\''+c.id+'\')">📋 Ver detalle</button>'+
         '<button class="btn '+(activa?'btn-warn':'btn-ok')+'" onclick="colSaToggle(\''+c.id+'\','+(activa?'false':'true')+')">'+( activa?'Cerrar':'Reabrir')+'</button>'+
-        '<button class="btn btn-err" onclick="colSaEliminar(\''+c.id+'\',\''+esc(c.titulo||'')+'\')">🗑️ Eliminar</button>'+
+        '<button class="btn btn-err" onclick="colSaEliminar(\''+c.id+'\')">🗑️ Eliminar</button>'+
       '</div></div></div>';
   }).join('');
 }
@@ -1034,7 +1034,8 @@ async function colSaToggle(id,activa){
   try{await db.collection('colectas').doc(id).update({activa});_colData=_colData.map(c=>c.id===id?{...c,activa}:c);colSaRenderLista();showToast(activa?'Colecta reabierta ✅':'Colecta cerrada','g');}
   catch(e){showToast('Error','r');}
 }
-async function colSaEliminar(id,titulo){
+async function colSaEliminar(id){
+  const _c=_colData.find(x=>x.id===id)||{}; const titulo=_c.titulo||'';
   if(!confirm('¿Eliminar la colecta "'+titulo+'" y todos sus movimientos? Esta acción no se puede deshacer.')) return;
   try{
     // Eliminar subcollections
