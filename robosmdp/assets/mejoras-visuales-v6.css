@@ -15,7 +15,7 @@
 .ll-ad{display:flex;flex-direction:column;gap:12px}
 .ll-ad .pub-slot{margin-bottom:0!important}
 .ll-ad .ad-frame{width:100%;position:relative;border-radius:13px;overflow:hidden;aspect-ratio:2/1;display:block!important;border:1px solid rgba(255,255,255,.08)}
-.ll-ad .ad-frame img{position:absolute!important;inset:0;width:100%!important;height:100%!important;object-fit:contain;border-radius:0!important}
+#landing .ll-ad .ad-frame img{position:absolute!important;inset:0;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;border-radius:0!important;background:transparent!important}
 
 /* ---- Últimos reportes: texto completo en 3 líneas con puntos suspensivos ---- */
 .rc-desc,.hf-desc{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;font-size:11.5px;font-weight:600;color:var(--t2);line-height:1.4;margin:0}
