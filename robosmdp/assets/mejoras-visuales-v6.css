@@ -14,7 +14,7 @@
 /* ---- Sponsors: mismo marco, misma altura, con aire entre uno y otro ---- */
 .ll-ad{display:flex;flex-direction:column;gap:12px}
 .ll-ad .pub-slot{margin-bottom:0!important}
-.ll-ad .ad-frame{position:relative;border-radius:13px;overflow:hidden;aspect-ratio:2/1;display:block!important;border:1px solid rgba(255,255,255,.08)}
+.ll-ad .ad-frame{width:100%;position:relative;border-radius:13px;overflow:hidden;aspect-ratio:2/1;display:block!important;border:1px solid rgba(255,255,255,.08)}
 .ll-ad .ad-frame img{position:absolute!important;inset:0;width:100%!important;height:100%!important;object-fit:contain;border-radius:0!important}
 
 /* ---- Últimos reportes: texto completo en 3 líneas con puntos suspensivos ---- */
