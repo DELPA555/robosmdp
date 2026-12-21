@@ -25,6 +25,7 @@ Mantener una única fuente de verdad accesible para el propietario, ChatGPT y Cl
 | [#9](https://github.com/DELPA555/robosmdp/pull/9) | ChatGPT | Tablero `/admin-analitica`: KPI reales, barrios, pendientes, categorías y CSV con aviso de muestras | INTEGRADO EN CÓDIGO DE PR #7; NO DESPLEGADO. Validar cobertura y autenticación admin |
 | [#12](https://github.com/DELPA555/robosmdp/pull/12) | Claude Code | `feat/colectas-panel-unificado`: módulo Colectas admin integrado como pestaña en `panel-organismos.html` (Lista, Nueva, Yo tengo esto; overlay con Movimientos, Agregar+foto, Checklist) | EN REVISIÓN; NO DESPLEGADO. Requiere prueba funcional y aprobación del propietario |
 | [#13](https://github.com/DELPA555/robosmdp/pull/13) | Claude Code | `feat/super-admin-unificado`: `super-admin.html` panel único con 9 tabs (Reportes, Patentes, Objetos, Mascotas, Foro, Chat, Rastreo, Organismos, Colectas). Reemplaza `panel-organismos.html` y `admin-colectas.html` para el admin. Login Firebase, lazy-load, ban modal, eliminar colecta completa (batch). | EN REVISIÓN; NO DESPLEGADO. Requiere prueba funcional, merge y decisión del propietario sobre qué paneles reemplazar |
+| [#17](https://github.com/DELPA555/robosmdp/pull/17) | Claude Code | `feat/mejoras-visuales-portada-20261221`: panel en vivo en el hero, estadísticas con separador de miles y "Últimos 7 días", tarjetas de reportes con barrio, minimapa clicable con leyenda, banners de sponsors a 2:1, "Acerca de" plegable, íconos IG/FB, mejor contraste | EN REVISIÓN; NO DESPLEGADO. Verificada en deploy preview (escritorio); falta móvil y tema claro |
 
 **Importante al integrar:** las PR #3, #4, #5 y #6 modifican `CLAUDE.md` y `robosmdp/index.html`; también #3 y #6 modifican `firestore.rules`. Resolver conflictos conservando todas las mejoras. Los PR #5 y #6 tampoco están desplegados. Al fusionar, conservar los dos cambios en frontend y las dos entradas del historial, resolviendo conflictos. No fusionar el PR #3 antes de migrar las IP/huellas históricas y probar la seguridad en producción. El PR #4 incorporó una segunda fase con estados internos e historial administrativo; no implica confirmación de un trámite oficial. Requiere prueba funcional de punta a punta antes de publicar. Ver instrucciones de despliegue en cada rama.
 
@@ -100,6 +101,21 @@ Usar este formato para cada entrada nueva:
 - Estado de deploy: NO DESPLEGADO / NETLIFY VERIFICADO / REGLAS FIREBASE VERIFICADAS / ANDROID VERIFICADA
 - Pendientes o riesgos:
 ```
+
+### 2026-12-21 — DON-01 Links de donación y alias de transferencia actualizados
+- Responsable: Claude Code.
+- Pedido y alcance: reemplazar los links de Mercado Pago ($1.000, $5.000, $10.000, sin monto y suscripción mensual) y mostrar solo titular "Iván Del Palacio" + alias `robosmdp.x` (sin CBU/CVU/CUIT).
+- Archivos modificados: `robosmdp/index.html` (bloque #colaborar y bloque de apoyo de la portada; `copyCBU()` copia el alias).
+- Pruebas: verificación visual en robosmdp.com.ar tras el merge (alias y titular visibles). Los links de pago no se ejecutaron.
+- Commit o PR: merge `ff6774f`.
+- Estado de deploy: NETLIFY VERIFICADO (visual).
+
+### 2026-12-21 — UX-01 Mejoras visuales de la portada
+- Responsable: Claude Code.
+- Alcance: ver PR #17. Archivos: `robosmdp/index.html`, `robosmdp/assets/mejoras-visuales-v6.css` (nuevo).
+- Pruebas: deploy preview en escritorio (stats, feed, banners, hero, "Seguir leyendo"). Mapa base del minimapa no cargó en el navegador de prueba (tiles de cartocdn); revisar en producción/móvil. Móvil y tema claro sin probar.
+- Estado de deploy: NO DESPLEGADO (PR #17 sin merge, requiere aprobación del propietario).
+- Pendiente relacionado: la regla `ad_clicks` (commit `c91b979`) sigue SIN publicar en Firebase hasta que el propietario publique `firestore.rules`.
 
 ### 2026-11-14 — NEWS-01 Portal periodístico integrado
 - Responsable: ChatGPT.
