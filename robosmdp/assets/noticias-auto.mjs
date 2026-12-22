@@ -4,6 +4,44 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "macrocentro-amenazas-policia-20261220",
+  "titulo": "Amenazas durante un control policial en Alberti y Buenos Aires",
+  "bajada": "Un hombre quedó imputado por resistencia a la autoridad y recuperó la libertad por disposición fiscal.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T17:15:36-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Durante un control del Operativo Sol a Sol realizado el domingo 20 de diciembre en el macrocentro, un hombre habría amenazado a una integrante de la fuerza policial. Según las crónicas publicadas el lunes, no hubo agresión física y el episodio contó con un testigo.\n\nLa Fiscalía de Flagrancia dispuso notificar al sospechoso de una causa por resistencia a la autoridad y permitir su libertad conforme al artículo 161 del Código Procesal Penal. La medida no equivale a una absolución ni a una condena.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-21-10-4-0-amenazo-de-muerte-a-una-policia-y-fue-aprehendido"
+    },
+    {
+      "nombre": "La Noticia 24",
+      "url": "https://lanoticia24.com/policiales/2026/12/21/amenazo-de-muerte-a-una-sargento-mientras-la-policia-lo-identificaba-en-mar-del-plata-como-quedo-libre/"
+    }
+  ]
+},
+{
+  "id": "costa-ituzaingo-arrebato-20261220",
+  "titulo": "Un arrebato en la costa terminó con una aprehensión",
+  "bajada": "Una mujer denunció la sustracción de una joya en la zona de Ituzaingó y el Boulevard Marítimo.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-22T17:15:36-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El domingo 20 de diciembre una mujer denunció que le habían quitado una cadena de oro mientras se encontraba en el sector costero de Ituzaingó. Según información policial publicada el lunes, particulares retuvieron a un sospechoso hasta la intervención de efectivos del Comando de Patrullas.\n\nLa Fiscalía de Flagrancia dispuso iniciar actuaciones y trasladar al aprehendido a Batán. No se informó una condena ni se confirmó la devolución de la joya. El caso es distinto del arrebato registrado el martes 22 cerca de la DDI.",
+  "fuentes": [
+    {
+      "nombre": "El Marplatense — información policial",
+      "url": "https://www.elmarplatense.com/dos-delincuentes-fueron-aprehendidos-en-mar-del-plata-uno-circulaba-en-una-moto-robada-y-otro-le-arrebato-una-cadena-de-oro-a-una-mujer"
+    }
+  ]
+},
+{
   "id": "beltran-bicicleta-recuperada-facebook-20261222",
   "titulo": "Fray Luis Beltrán: recuperó su bicicleta semanas después de un asalto",
   "bajada": "La Policía encontró el rodado ofrecido en redes sociales y lo restituyó a su propietario.",
