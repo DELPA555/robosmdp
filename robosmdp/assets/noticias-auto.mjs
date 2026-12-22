@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "emsur-alquiler-cargador-frontal-401-millones-20261222",
+  "titulo": "$401 millones para alquilar una pala cargadora: ¿por qué el Municipio no la compra?",
+  "bajada": "El segundo llamado del EMSUR vuelve a plantear una pregunta sobre la administración de los recursos municipales: cuánto cuesta alquilar frente a comprar.",
+  "categoria": "investigaciones",
+  "fecha": "2026-12-22T09:07:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "documentos",
+  "imagen": "",
+  "texto": "El EMSUR convocó a un segundo llamado de la Licitación Pública 1/2026 para alquilar un cargador frontal, con un presupuesto oficial de $401.694.289,92 y apertura prevista para el 22 de diciembre a las 11. El primer llamado había previsto la apertura el 25 de noviembre por el mismo importe. El presupuesto no constituye una adjudicación ni un pago.\n\nUna investigación preliminar de Robos MDP comparó valores orientativos de maquinaria nueva: entre USD 47.300 y USD 87.000 para equipos de uno a tres metros cúbicos, según referencias comerciales aún pendientes de actualización y confirmación de impuestos. No son cotizaciones equivalentes al servicio licitado y no permiten concluir que exista sobreprecio.\n\nLa pregunta central es qué recibe el Municipio por ese presupuesto: cuántas unidades, durante cuánto tiempo, con cuántas horas de trabajo y si incluye combustible, operarios, seguros y mantenimiento. Comprar incorpora un activo al patrimonio público; alquilar puede resultar conveniente según las condiciones del servicio. Sin el pliego técnico completo y un análisis de costos no es posible determinar cuál alternativa resulta más económica.\n\nRobos MDP solicita públicamente al EMSUR que explique los fundamentos de la contratación, el motivo del segundo llamado y los gastos históricos en alquiler de maquinaria. No contamos aún con una respuesta institucional ni con una adjudicación confirmada. Los contribuyentes tienen derecho a conocer los criterios que sustentan una decisión de esta magnitud.",
+  "fuentes": [
+    {
+      "nombre": "Aviso del segundo llamado — reproducción del Boletín Oficial",
+      "url": "https://indicadores.ar/contrataciones/llamados/aviso/ente-municipal-de-servicios-urbanos-de-general-pueyrredon-licitacion-publica-n-1-2026-bc47a9"
+    },
+    {
+      "nombre": "Aviso del primer llamado — reproducción del Boletín Oficial",
+      "url": "https://indicadores.ar/contrataciones/llamados/aviso/ente-municipal-de-servicios-urbanos-de-general-pueyrredon-licitacion-publica-n-1-2026-ae82b9"
+    }
+  ]
+},
+{
   "id": "puerto-robo-pertenencias-camioneta-20261212",
   "titulo": "Puerto: recuperaron pertenencias de una camioneta tras un operativo policial",
   "bajada": "Tres hombres quedaron a disposición de la Justicia tras una intervención iniciada por las cámaras municipales.",
