@@ -96,7 +96,7 @@ export const AUTOMATICAS = [
   "autor": "Redacción Robos MDP",
   "arte": "documentos",
   "imagen": "",
-  "texto": "El EMSUR convocó a un segundo llamado de la Licitación Pública 1/2026 para alquilar un cargador frontal, con un presupuesto oficial de $401.694.289,92 y apertura prevista para el 22 de diciembre a las 11. El primer llamado había previsto la apertura el 25 de noviembre por el mismo importe. El presupuesto no constituye una adjudicación ni un pago.\n\nUna investigación preliminar de Robos MDP comparó valores orientativos de maquinaria nueva: entre USD 47.300 y USD 87.000 para equipos de uno a tres metros cúbicos, según referencias comerciales aún pendientes de actualización y confirmación de impuestos. No son cotizaciones equivalentes al servicio licitado y no permiten concluir que exista sobreprecio.\n\nLa pregunta central es qué recibe el Municipio por ese presupuesto: cuántas unidades, durante cuánto tiempo, con cuántas horas de trabajo y si incluye combustible, operarios, seguros y mantenimiento. Comprar incorpora un activo al patrimonio público; alquilar puede resultar conveniente según las condiciones del servicio. Sin el pliego técnico completo y un análisis de costos no es posible determinar cuál alternativa resulta más económica.\n\nRobos MDP solicita públicamente al EMSUR que explique los fundamentos de la contratación, el motivo del segundo llamado y los gastos históricos en alquiler de maquinaria. No contamos aún con una respuesta institucional ni con una adjudicación confirmada. Los contribuyentes tienen derecho a conocer los criterios que sustentan una decisión de esta magnitud.",
+  "texto": "El EMSUR convocó a un segundo llamado de la Licitación Pública 1/2026 para alquilar un cargador frontal, con un presupuesto oficial de $401.694.289,92 y apertura prevista para el 22 de diciembre a las 11. El primer llamado había previsto la apertura el 25 de noviembre por el mismo importe. El presupuesto no constituye una adjudicación ni un pago.\n\nUna investigación preliminar de Robos MDP comparó valores orientativos de maquinaria nueva: entre USD 47.300 y USD 87.000 para equipos de uno a tres metros cúbicos, según referencias comerciales aún pendientes de actualización y confirmación de impuestos. No son cotizaciones equivalentes al servicio licitado y no permiten concluir que exista sobreprecio.\n\nLa pregunta central es qué recibe el Municipio por ese presupuesto: cuántas unidades, durante cuánto tiempo, con cuántas horas de trabajo y si incluye combustible, operarios, seguros y mantenimiento. Comprar incorpora un activo al patrimonio público; alquilar puede resultar conveniente según las condiciones del servicio. Sin el pliego técnico completo y un análisis de costos no es posible determinar cuál alternativa resulta más económica.\n\nRobos MDP solicita públicamente al EMSUR que explique los fundamentos de la contratación, el motivo del segundo llamado y los gastos históricos en alquiler de maquinaria. No contamos aún con una respuesta institucional ni con una adjudicación confirmada. Los contribuyentes tienen derecho a conocer los criterios que sustentan una decisión de esta magnitud.\n\nCUATRO MODELOS Y SUS PRECIOS\n\nEl relevamiento de ofertas de maquinaria nueva publicado en Agrofy permite dimensionar el presupuesto. Para expresar los valores en pesos utilizamos un tipo de cambio exclusivamente ilustrativo de $1.500 por dólar, no una cotización oficial del día.\n\nXCMG LW180K — balde de 1 m³. USD 47.300, equivalentes a $70.950.000. El presupuesto permitiría adquirir hipotéticamente cinco unidades por $354.750.000 antes de gastos adicionales.\n\nXCMG LW300KN — balde de 2 m³, carga nominal de 3 toneladas y motor de 125 HP según la oferta de Reyma. USD 62.000, equivalentes a $93.000.000. El aviso de Mercado Libre aclara IVA del 10,5%: con ese impuesto, el equivalente sería $102.765.000 por unidad. Tres unidades sumarían $308.295.000 con IVA; cuatro superarían el presupuesto. Sin IVA, cuatro sumarían $372.000.000.\n\nXCMG XC958 — balde de 3 m³. USD 87.000, equivalentes a $130.500.000. Tres unidades sumarían $391.500.000 antes de impuestos y gastos.\n\nXCMG LW700KN — equipo de mayor porte, anunciado con capacidad de carga de siete toneladas y 310 HP. USD 255.000, equivalentes a $382.500.000 antes de gastos adicionales.\n\nLas publicaciones comerciales contienen fotografías de cada modelo, accesibles en los enlaces al final de esta nota. Los precios son ofertas orientativas, no presupuestos firmes ni garantía de disponibilidad. Las máquinas tienen capacidades diferentes y no necesariamente satisfacen las especificaciones del EMSUR.\n\nEL ANTECEDENTE DE UN MUNICIPIO QUE OPTÓ POR COMPRAR\n\nLa Ordenanza 10/2025 de Alcira, Córdoba, documenta una oferta de G&G Motors por una XCMG LW300KN de 2 m³ y 125 HP a $77.659.814,38 con IVA, entrega inmediata y garantía de un año. Es un antecedente histórico de adquisición municipal, no un precio vigente ni prueba de equivalencia con el servicio marplatense.\n\nEL COSTO REAL DE ALQUILAR FRENTE A COMPRAR\n\nUna comparación seria debe contemplar el valor residual de la máquina, amortización, financiación, combustible, personal, mantenimiento, seguros, disponibilidad de reemplazos y horas efectivas de operación. Si el alquiler incluye varios equipos o servicios adicionales, el análisis cambia sustancialmente. El expediente completo es indispensable para establecerlo.\n\nRobos MDP reclama que se publique el pliego, las ofertas recibidas, el informe de evaluación económica y, cuando exista, el acto de adjudicación. También interesa conocer el gasto de los últimos tres años en alquiler de maquinaria y las razones por las que se convocó un segundo llamado. No se ha acreditado una irregularidad ni se ha recibido respuesta institucional. La transparencia exige explicar no solamente cuánto se presupuesta, sino qué se obtiene a cambio.",
   "fuentes": [
     {
       "nombre": "Aviso del segundo llamado — reproducción del Boletín Oficial",
@@ -105,6 +105,26 @@ export const AUTOMATICAS = [
     {
       "nombre": "Aviso del primer llamado — reproducción del Boletín Oficial",
       "url": "https://indicadores.ar/contrataciones/llamados/aviso/ente-municipal-de-servicios-urbanos-de-general-pueyrredon-licitacion-publica-n-1-2026-ae82b9"
+    },
+    {
+      "nombre": "Agrofy — ofertas y fotografías de cargadoras XCMG nuevas",
+      "url": "https://www.agrofy.com.ar/palas-cargadoras/nuevo/xcmg/venta/ano-2026"
+    },
+    {
+      "nombre": "Agrofy — LW180K, ofertas y fotografías",
+      "url": "https://www.agrofy.com.ar/palas-cargadoras/xcmg/lw180k"
+    },
+    {
+      "nombre": "Reyma — LW300KN, precio, IVA y fotografías",
+      "url": "https://vehiculo.mercadolibre.com.ar/MLA-2436411288-pala-cargadora-xcmg-lw300kn-2m3-_JM"
+    },
+    {
+      "nombre": "XCMG — ficha ilustrada LW300KN",
+      "url": "https://xcmg-america.com/la/wp-content/uploads/2023/03/ES.-Lamina-LW300KN-V2-Julio-2024.pdf"
+    },
+    {
+      "nombre": "Municipalidad de Alcira — Ordenanza 10/2025",
+      "url": "https://www.alcira-gigena.gob.ar/wp-content/uploads/2025/04/10-25.pdf"
     }
   ]
 },
