@@ -4,6 +4,69 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "la-perla-almacen-gas-pimienta-20261222",
+  "titulo": "La Perla: un almacenero denunció un ataque con gas pimienta",
+  "bajada": "El episodio ocurrió el 12 de diciembre y las imágenes de seguridad fueron difundidas este martes.",
+  "categoria": "comerciantes",
+  "fecha": "2026-12-22T18:16:22-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un comercio de España entre 11 de Septiembre y Balcarce fue escenario de un robo denunciado por su dueño. El comerciante relató que dos personas ingresaron el 12 de diciembre y que una de ellas le roció el rostro con un irritante mientras sustraían alimentos.\n\nEl testimonio difundido este martes y las imágenes de vigilancia publicadas por la prensa permiten documentar el episodio. El dueño también refirió un incidente anterior. No se informó si hubo detenciones ni se confirmó judicialmente la identidad de los involucrados.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-22-16-26-0-video-le-tiraron-gas-pimienta-a-un-almacenero-de-la-perla-y-le-robaron-un-mantecol-y-papas-fritas"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/22/119026-comerciante-fue-atacado-con-gas-pimienta-se-llevaron-dos-paquetes-de-papas-fritas-y-un-mantecol"
+    }
+  ]
+},
+{
+  "id": "rivadavia-alerta-monitoreo-electronico-20261222",
+  "titulo": "Bernardino Rivadavia: una alerta de monitoreo terminó en una causa penal",
+  "bajada": "La Policía verificó el dispositivo electrónico y la Fiscalía dispuso la libertad del imputado.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T18:16:22-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Una alerta de un dispositivo de monitoreo judicial motivó la intervención del Comando de Patrullas Norte en el barrio Bernardino Rivadavia. Según la información policial difundida el 22 de diciembre, el hombre se habría negado a colaborar con la identificación y el control.\n\nLos efectivos comprobaron posteriormente que el equipo funcionaba. La Fiscalía de Flagrancia dispuso iniciar una causa por resistencia a la autoridad y concederle la libertad. La alerta por sí sola no demuestra que se haya cometido otro delito.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-22-12-10-0-se-enojo-con-los-policias-que-fueron-a-controlar-su-tobillera-electronica-y-termino-en-un-calabozo"
+    },
+    {
+      "nombre": "QZ Noticias",
+      "url": "https://www.qznoticias.com/policiales/una-alerta-por-una-tobillera-electronica-derivo-en-un-procedimiento-policial-por-resistencia-a-la-autoridad"
+    }
+  ]
+},
+{
+  "id": "guido-jimenez-declaracion-vigilador-20261222",
+  "titulo": "Caso Guido: el vigilador declaró ante la Fiscalía y continúa en libertad",
+  "bajada": "Una nueva declaración se incorporó a la investigación por la muerte del joven tras las agresiones en el centro.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T18:16:22-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un nuevo avance en la causa por la muerte de Guido Jiménez fue informado este martes 22 de diciembre. Según La Capital, el vigilador investigado admitió ante la Fiscalía haber golpeado al joven, aunque negó haber previsto un desenlace mortal. La publicación indica que salió de Tribunales en libertad.\n\nLa familia había reclamado el lunes el esclarecimiento de las agresiones y de la atención posterior. La investigación debe determinar la relación causal entre las lesiones y el fallecimiento. Las versiones publicadas difieren en algunas fechas y todavía no se cuenta con una sentencia ni con acceso directo a la declaración judicial.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — declaración del imputado",
+      "url": "https://www.lacapitalmdp.com/caso-guido-jimenez-el-vigilador-reconocio-que-lo-golpeo-pero-dijo-que-no-penso-que-moriria-por-eso/"
+    },
+    {
+      "nombre": "Qué Digital — antecedentes y reclamo familiar",
+      "url": "https://quedigital.com.ar/sociedad/protesta-por-la-muerte-de-guido-jimenez-para-la-familia-se-trato-de-un-asesinato/"
+    }
+  ]
+},
+{
   "id": "macrocentro-amenazas-policia-20261220",
   "titulo": "Amenazas durante un control policial en Alberti y Buenos Aires",
   "bajada": "Un hombre quedó imputado por resistencia a la autoridad y recuperó la libertad por disposición fiscal.",
