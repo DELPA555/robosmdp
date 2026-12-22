@@ -4,6 +4,82 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "san-jacinto-mondial-recuperada-gps-20261222",
+  "titulo": "Una moto robada en el centro fue localizada en San Jacinto",
+  "bajada": "El rastreo satelital orientó un allanamiento de urgencia y la Justicia investiga un posible encubrimiento.",
+  "categoria": "recuperados",
+  "fecha": "2026-12-22T19:14:02-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Una motocicleta Mondial TD 150 denunciada como robada durante la mañana del 22 de diciembre en el centro de Mar del Plata fue localizada en San Jacinto. Según el reporte policial difundido por Radio 10, la señal de geolocalización permitió orientar la búsqueda y la Fiscalía autorizó un allanamiento urgente.\n\nLa Comisaría Decimotercera secuestró el vehículo, que presentaba daños en el encendido. Un hombre quedó imputado por encubrimiento y fue trasladado a la Unidad Penal 44. La restitución al propietario quedó pendiente de las actuaciones correspondientes.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/recuperaron-una-moto-robada-gracias-al-rastreo-satelital-y-detuvieron-a-un-hombre-en-san-jacinto/"
+    }
+  ]
+},
+{
+  "id": "luro-pet-shop-tentativa-asalto-20261222",
+  "titulo": "Intento de asalto en un comercio de avenida Luro terminó con un detenido",
+  "bajada": "Un empleado intervino durante el episodio y la Fiscalía inició una causa por tentativa de robo agravado.",
+  "categoria": "comerciantes",
+  "fecha": "2026-12-22T19:14:02-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un comercio de productos para mascotas ubicado en avenida Luro al 9700 fue escenario de un intento de robo informado este martes 22 de diciembre. De acuerdo con el reporte difundido por Radio 10, un hombre habría intimidado a los trabajadores con un arma blanca para exigir dinero.\n\nUno de los empleados logró reducirlo y el Comando de Patrullas Norte intervino en el lugar. La Fiscalía 14 dispuso su imputación por tentativa de robo agravado y su traslado a Batán. No se informó una condena ni un balance de lesiones. Ante situaciones similares, la prioridad debe ser preservar la integridad física.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/intento-asaltar-un-pet-shop-con-un-cuchillo-y-fue-reducido-por-un-empleado/"
+    }
+  ]
+},
+{
+  "id": "sierra-padres-preventiva-estupefacientes-20261222",
+  "titulo": "La Justicia Federal ordenó seis meses de prisión preventiva en una causa por drogas",
+  "bajada": "La investigación abarca Mar del Plata y Sierra de los Padres y continuará durante un plazo máximo de un año.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T19:14:02-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "La Justicia Federal de Mar del Plata dispuso este 22 de diciembre una prisión preventiva de 180 días para un hombre investigado por presunta comercialización de estupefacientes. El Ministerio Público Fiscal confirmó la medida, adoptada después de formalizar la investigación penal.\n\nLa causa comenzó en mayo y derivó en procedimientos durante los primeros días de diciembre, con secuestros de cannabis y más de 1.200 comprimidos de éxtasis. El juez fijó un plazo máximo de un año para la investigación. La medida cautelar no equivale a una declaración de culpabilidad.",
+  "fuentes": [
+    {
+      "nombre": "Ministerio Público Fiscal",
+      "url": "https://www.fiscales.gob.ar/narcocriminalidad/mar-del-plata-dictaron-180-dias-de-prision-preventiva-a-un-hombre-acusado-de-comercializar-marihuana-y-extasis/"
+    },
+    {
+      "nombre": "QZ Noticias",
+      "url": "https://www.qznoticias.com/policiales/dictaron-180-dias-de-prision-preventiva-para-un-hombre-acusado-de-vender-marihuana-y-extasis-en-mar-del-plata"
+    }
+  ]
+},
+{
+  "id": "batan-control-visitas-estupefacientes-20261222",
+  "titulo": "Un control de visitas en Batán derivó en una imputación penal",
+  "bajada": "La Fiscalía de Estupefacientes intervino tras el hallazgo de sustancias en la Unidad Penal 15.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T19:14:02-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un procedimiento de control de visitantes en la Unidad Penal 15 de Batán motivó una investigación penal este martes 22 de diciembre. La información difundida por Radio 10 y La Capital coincide en que una mujer fue interceptada y posteriormente notificada de una causa por presunto suministro agravado en grado de tentativa.\n\nRadio 10 informó que se encontró cannabis y que otra sustancia dio resultado negativo para cocaína en la prueba inicial, mientras que el titular de La Capital mencionó cocaína. Esa discrepancia impide afirmar la composición de la segunda sustancia sin una pericia definitiva. La Fiscalía dispuso la libertad de la imputada.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/intento-ingresar-droga-a-la-unidad-penal-15-y-fue-imputada/"
+    },
+    {
+      "nombre": "La Capital (reproducción en Títulos)",
+      "url": "https://titulos.com.ar/nota/472093/una-mujer-intento-ingresar-marihuana-y-cocaina-a-la-carcel-de-batan"
+    }
+  ]
+},
+{
   "id": "la-perla-almacen-gas-pimienta-20261222",
   "titulo": "La Perla: un almacenero denunció un ataque con gas pimienta",
   "bajada": "El episodio ocurrió el 12 de diciembre y las imágenes de seguridad fueron difundidas este martes.",
