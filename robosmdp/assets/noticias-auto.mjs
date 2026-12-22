@@ -4,6 +4,124 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "beltran-bicicleta-recuperada-facebook-20261222",
+  "titulo": "Fray Luis Beltrán: recuperó su bicicleta semanas después de un asalto",
+  "bajada": "La Policía encontró el rodado ofrecido en redes sociales y lo restituyó a su propietario.",
+  "categoria": "recuperados",
+  "fecha": "2026-12-22T16:16:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El 27 de noviembre un vecino denunció que dos personas lo habían agredido y despojado de su bicicleta en Gandhi y Condarco. El recupero fue informado el 22 de diciembre, luego de que agentes de la Comisaría Decimoquinta localizaran una oferta de venta en Facebook.\n\nLa Justicia dispuso identificar a quien tenía el rodado, sin restringir su libertad. La bicicleta volvió a manos del damnificado. No se ha establecido públicamente que esa persona haya intervenido en el asalto original.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-22-10-5-0-recuperaron-una-bicicleta-que-habia-sido-robada-los-ladrones-la-querian-revender-por-facebook"
+    }
+  ]
+},
+{
+  "id": "garay-arenales-arrebato-cadena-20261222",
+  "titulo": "Garay y Arenales: recuperaron una cadena tras un arrebato y una aprehensión",
+  "bajada": "La DDI intervino este martes y la Fiscalía investiga posibles vínculos con otros episodios similares.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-22T16:16:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un peatón denunció este martes 22 de diciembre que le habían sustraído una cadena de oro en Garay y Arenales. Agentes de la DDI intervinieron y aprehendieron a un joven. Según la información policial difundida por Radio Brisas, un transeúnte encontró la cadena y la devolvió, aunque faltaba un dije.\n\nLa Fiscalía de Flagrancia dispuso el traslado del sospechoso a Batán. Se investigan posibles conexiones con otros arrebatos registrados en videos, sin que hasta el momento se hayan acreditado esas vinculaciones ni exista condena.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/22/119056-arrebato-una-cadena-de-oro-en-mar-del-plata-intento-escapar-en-bicicleta-y-fue-detenido"
+    }
+  ]
+},
+{
+  "id": "cerrito-sur-moreno-avance-judicial-20261222",
+  "titulo": "Crimen en Cerrito Sur: la Fiscalía pidió detener a otros dos sospechosos",
+  "bajada": "La causa por la muerte de Ricardo Moreno incorporó nuevas medidas judiciales, informadas el 21 y 22 de diciembre.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T16:16:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "La investigación por la muerte de Ricardo Moreno, ocurrida el 7 de diciembre en Cerrito Sur, avanzó con la identificación de otros dos sospechosos adultos. La Fiscalía solicitó sus detenciones, según informó 0223 el 21 de diciembre.\n\nEn una audiencia del 18 de diciembre, la Justicia resolvió mantener en prisión preventiva a uno de los adolescentes imputados y excarcelar al otro. Las medidas cautelares no equivalen a una sentencia. No se ha confirmado la ejecución de las nuevas órdenes solicitadas. Se preservan las identidades de los menores.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-21-19-59-0-crimen-de-pipo-moreno-identificaron-a-otros-dos-sospechosos-y-pidieron-sus-detenciones"
+    },
+    {
+      "nombre": "Latitud 51",
+      "url": "https://latitud51digital.com/17648/"
+    }
+  ]
+},
+{
+  "id": "paseo-davila-intervencion-policial-20261222",
+  "titulo": "Paseo Dávila: una alerta al 911 terminó en una aprehensión",
+  "bajada": "La Policía intervino por una presunta contravención en el espacio público costero.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-22T16:16:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Un llamado al 911 motivó la intervención del Comando de Patrullas en 11 de Septiembre y la costa, según información difundida el 22 de diciembre. Los agentes encontraron a un hombre que presuntamente realizaba exhibiciones obscenas en el espacio público.\n\nDos medios locales informaron que se negó a identificarse y fue aprehendido. Las actuaciones quedaron bajo intervención del Juzgado Correccional N.º 2 por presuntas infracciones contravencionales. No se informó una resolución definitiva.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/aprehendieron-a-un-hombre-por-exhibiciones-obscenas-en-el-paseo-davila/"
+    },
+    {
+      "nombre": "Noticias Mar del Plata",
+      "url": "https://noticiasmardelplata.com/mostro-sus-partes-intimas-en-pleno-paseo-davila-y-se-enfrento-con-la-policia/"
+    }
+  ]
+},
+{
+  "id": "cerrito-sur-estafa-tarjetas-20261221",
+  "titulo": "Cerrito Sur: una investigación por tarjetas sustraídas terminó con una imputación",
+  "bajada": "La Fiscalía notificó a una mujer por presunta estafa y no ordenó su detención.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-22T16:16:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "La sustracción de tarjetas bancarias del interior de un automóvil derivó en una investigación por compras presuntamente fraudulentas. El procedimiento de la Comisaría Quinta fue informado el 21 de diciembre y permitió localizar a una sospechosa en Cerrito Sur.\n\nLa Fiscalía N.º 7 dispuso notificarla de la causa por estafa, sin imponer restricciones a su libertad. No se informó el monto de las operaciones ni una sentencia. Ante una sustracción de tarjetas, conviene bloquearlas y comunicar al banco los consumos desconocidos.",
+  "fuentes": [
+    {
+      "nombre": "El Marplatense",
+      "url": "https://www.elmarplatense.com/la-encontraron-en-cerrito-sur-y-la-acusaron-de-comprar-con-tarjetas-robadas"
+    },
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/la-demoraron-acusada-de-realizar-compras-con-tarjetas-robadas-en-mar-del-plata/"
+    }
+  ]
+},
+{
+  "id": "ford-focus-secuestro-alio-20261221",
+  "titulo": "Secuestraron un Ford Focus buscado por hurto automotor",
+  "bajada": "El operativo comenzó en Alió y Falucho y terminó con un imputado por encubrimiento.",
+  "categoria": "recuperados",
+  "fecha": "2026-12-22T16:16:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El 21 de diciembre efectivos del Comando de Patrullas Norte detectaron un Ford Focus con pedido de secuestro por hurto automotor. El procedimiento comenzó en Alió y Falucho y concluyó tras una colisión en la zona de Chilavert.\n\nLa Policía secuestró el vehículo y la Fiscalía de Flagrancia dispuso trasladar al conductor a la Unidad Penal 44, imputado por encubrimiento. No se ha acreditado que el conductor haya cometido la sustracción original ni se informó la devolución del automóvil a su dueño.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/21/118975-circulaba-en-un-auto-con-pedido-de-secuestro-y-termino-aprehendido"
+    },
+    {
+      "nombre": "Noticias Mar del Plata",
+      "url": "https://noticiasmardelplata.com/robo-un-auto-y-lo-descubrio-la-policia-horas-despues-intento-escapar-choco-y-termino-en-batan/"
+    }
+  ]
+},
+{
   "id": "la-perla-vineria-prestamo-forzado-20261218",
   "titulo": "Un asalto en La Perla dejó a un trabajador con una deuda de $474.000",
   "bajada": "Dos personas fueron aprehendidas tras la investigación de un robo a un comercio de 3 de Febrero al 3000.",
