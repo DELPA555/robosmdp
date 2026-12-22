@@ -4,6 +4,90 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "la-perla-vineria-prestamo-forzado-20261218",
+  "titulo": "Un asalto en La Perla dejó a un trabajador con una deuda de $474.000",
+  "bajada": "Dos personas fueron aprehendidas tras la investigación de un robo a un comercio de 3 de Febrero al 3000.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-22T09:10:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "El 18 de diciembre un trabajador de una vinería denunció que, además de quitarle la recaudación, los asaltantes lo obligaron bajo amenazas a obtener un crédito digital y transferir $474.000. La investigación policial incorporó registros de videovigilancia y el 21 de diciembre se informó la aprehensión de dos sospechosos reconocidos por la víctima. Interviene la Fiscalía 14 por robo agravado. No se informó la cancelación de la deuda ni una condena. El episodio evidencia el impacto financiero que puede prolongarse después de un asalto.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/21/118852-aprehendieron-a-dos-personas-acusadas-de-robar-en-una-vineria-de-mar-del-plata"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/obligaron-a-un-empleado-de-una-vineria-a-sacar-un-prestamo-de-casi-medio-millon-de-pesos-durante-un-robo/"
+    }
+  ]
+},
+{
+  "id": "belgrano-asalto-adultos-mayores-20261217",
+  "titulo": "Barrio Belgrano: dos adultos mayores heridos y un detenido por un asalto",
+  "bajada": "La investigación avanzó después de un violento episodio vinculado con el robo de una garrafa.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T09:10:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "Dos hombres de 63 y 70 años sufrieron heridas cortantes al intentar impedir la sustracción de una garrafa en el barrio Belgrano el 17 de diciembre. Un allanamiento posterior permitió encontrar vehículos desguazados. El 19 de diciembre fue detenido un sospechoso que al día siguiente ejerció su derecho a no declarar ante la Fiscalía 7. Otro posible participante continúa sin identificar, según la información publicada. La investigación permanece abierta y no existe una condena por este hecho.",
+  "fuentes": [
+    {
+      "nombre": "Qué Digital",
+      "url": "https://quedigital.com.ar/policiales/dos-hombres-heridos-tras-el-robo-de-una-garrafa-buscan-a-un-acusado/"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/se-nego-a-declarar-el-acusado-del-brutal-asalto-a-dos-hombres-en-el-barrio-belgrano/"
+    }
+  ]
+},
+{
+  "id": "guido-jimenez-marcha-justicia-20261221",
+  "titulo": "Justicia por Guido: una movilización reclamó respuestas por su muerte",
+  "bajada": "Familiares y allegados recorrieron el centro el 21 de diciembre para exigir avances en la investigación.",
+  "categoria": "justicia",
+  "fecha": "2026-12-22T09:10:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "texto": "La muerte de Guido Jiménez, ocurrida el 17 de diciembre después de una internación por un traumatismo grave, motivó una movilización en el centro marplatense el lunes 21. La familia y su abogado cuestionaron las circunstancias de las agresiones y el posterior traslado del joven. La investigación fiscal incluye una imputación por lesiones graves contra un vigilador y actuaciones por presunto encubrimiento respecto de otras personas. También se analiza la atención médica. Las responsabilidades y la relación causal con el fallecimiento deben establecerse judicialmente. No hay una condena informada.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-21-16-37-0-guido-estuvo-en-el-lugar-y-momento-equivocado-familiares-y-amigos-marcharon-por-el-centro-para-exigir-que-se-esclarezca-su-muerte"
+    },
+    {
+      "nombre": "Infobae (antecedentes)",
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/17/investigan-la-muerte-de-un-hombre-de-30-anos-en-mar-del-plata/"
+    }
+  ]
+},
+{
+  "id": "balneario-casino-tentativa-hurto-20261220",
+  "titulo": "Investigan un intento de hurto en las carpas del balneario Casino",
+  "bajada": "La Policía intervino el domingo 20 de diciembre en el sector costero del Boulevard Marítimo al 2300.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-22T09:10:00-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "/assets/noticias/playa-bristol-2025.webp",
+  "texto": "Según información policial difundida por 0223 el 21 de diciembre, dos personas fueron detectadas mientras presuntamente intentaban sustraer objetos de las carpas de un balneario céntrico. Una fue aprehendida y la otra se retiró del lugar. La Fiscalía de Flagrancia dispuso notificar al imputado por tentativa de hurto y luego otorgarle la libertad. No se comunicaron pérdidas concretas ni una condena. El episodio recuerda la importancia de mantener las pertenencias bajo supervisión durante la temporada.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-21-11-21-0-de-la-playa-a-la-comisaria-lo-atraparon-cuando-intentaba-robar-en-un-balneario"
+    }
+  ],
+  "alt_imagen": "Playa Bristol y costa de Mar del Plata en enero de 2025",
+  "credito_imagen": "Foto de archivo (2025): Ezarate / Wikimedia Commons · CC BY-SA 4.0. No muestra el hecho.",
+  "fuente_imagen": "https://commons.wikimedia.org/wiki/File:PlayaBristol-MDP-ene2025.jpg",
+  "licencia_imagen": "https://creativecommons.org/licenses/by-sa/4.0/"
+},
+{
   "id": "emsur-alquiler-cargador-frontal-401-millones-20261222",
   "titulo": "$401 millones para alquilar una pala cargadora: ¿por qué el Municipio no la compra?",
   "bajada": "El segundo llamado del EMSUR vuelve a plantear una pregunta sobre la administración de los recursos municipales: cuánto cuesta alquilar frente a comprar.",
