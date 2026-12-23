@@ -4,6 +4,65 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "constitucion-mondial-recuperada-febrero-20261223",
+  "titulo": "Recuperaron en avenida Constitución una moto buscada desde febrero",
+  "bajada": "Un control policial en la zona norte permitió localizar una Mondial 110 denunciada como sustraída diez meses atrás.",
+  "categoria": "recuperados",
+  "fecha": "2026-12-23T17:12:35-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "La noche del 22 de diciembre, efectivos del Grupo de Prevención Motorizada interceptaron una motocicleta en Constitución y Dante Alighieri. La consulta de sus datos reveló un pedido de secuestro por un hurto denunciado el 14 de febrero.\n\nSegún informó 0223, la fiscalía de Flagrancia dispuso el secuestro del vehículo y la notificación de una imputación por encubrimiento al conductor, quien recuperó la libertad. La recuperación del rodado no determina por sí sola quién cometió el hurto original.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-11-25-0-motociclista-hacia-maniobras-imprudentes-lo-paro-la-policia-descubrio-un-grave-delito-y-quedo-detenido"
+    }
+  ],
+  "imagen": ""
+},
+{
+  "id": "cerrito-solis-hurto-choque-20261223",
+  "titulo": "Dos heridos y un aprehendido tras un procedimiento por hurto en Cerrito y Solís",
+  "bajada": "La intervención policial del martes terminó con una colisión y la recuperación de pertenencias de un vehículo.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-23T17:12:35-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "El 22 de diciembre, una intervención policial por la presunta sustracción de pertenencias de una camioneta en Cerrito y Solís terminó con un choque. Dos ocupantes de otro vehículo recibieron asistencia del SAME por lesiones leves.\n\nLos efectivos aprehendieron a un hombre y recuperaron diversos objetos. Las fiscalías intervinientes dispusieron actuaciones por tentativa de hurto y lesiones culposas. Las coberturas coinciden en los datos centrales. Como medida preventiva, conviene comprobar el cierre del vehículo antes de alejarse y evitar dejar objetos de valor a la vista.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-9-21-0-robo-con-un-inhibidor-lo-descubrio-la-policia-y-en-la-huida-choco-contra-una-camioneta"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/23/119158-capturan-a-delincuente-que-robaba-en-vehiculos-con-inhibidor-de-alarma"
+    }
+  ],
+  "imagen": ""
+},
+{
+  "id": "pami-formalizacion-326-hechos-20261223",
+  "titulo": "La Fiscalía Federal formalizó una investigación por 326 presuntas defraudaciones al PAMI",
+  "bajada": "Tres personas quedaron imputadas en una causa por recetas electrónicas cuestionadas; resta determinar el perjuicio económico.",
+  "categoria": "justicia",
+  "fecha": "2026-12-23T17:12:35-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "El Ministerio Público Fiscal informó el 23 de diciembre que el lunes se formalizó una investigación contra tres personas por presuntas defraudaciones vinculadas con recetas electrónicas del PAMI. Según la acusación, se utilizaron datos de 194 afiliados y credenciales de 18 profesionales sin consentimiento.\n\nEn 284 de los 326 hechos investigados se registró entrega de medicamentos. El juez fijó 180 días para profundizar la pesquisa, con medidas de sujeción al proceso y restricciones de salida del país. El monto del perjuicio aún debe establecerse. Esta comunicación describe una instancia procesal, no una condena.",
+  "fuentes": [
+    {
+      "nombre": "Ministerio Público Fiscal",
+      "url": "https://www.fiscales.gob.ar/fiscalias/mar-del-plata-imputaron-a-tres-personas-por-maniobras-de-defraudacion-al-pami-a-traves-de-la-venta-de-recetas-apocrifas/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-13-0-0-imputan-a-tres-personas-en-mar-del-plata-por-la-venta-de-recetas-de-pami-usaban-datos-de-afiliados-y-medicos"
+    }
+  ],
+  "imagen": ""
+},
+{
   "id": "mar-del-plata-detencion-causa-rauch-20261221",
   "titulo": "Un allanamiento en Mar del Plata permitió avanzar en una causa por un asalto en Rauch",
   "bajada": "La Justicia de Azul ordenó detener a un sospechoso por un robo investigado desde septiembre.",
