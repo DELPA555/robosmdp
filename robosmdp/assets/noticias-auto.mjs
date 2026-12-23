@@ -4,6 +4,40 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "mar-del-plata-detencion-causa-rauch-20261221",
+  "titulo": "Un allanamiento en Mar del Plata permitió avanzar en una causa por un asalto en Rauch",
+  "bajada": "La Justicia de Azul ordenó detener a un sospechoso por un robo investigado desde septiembre.",
+  "categoria": "justicia",
+  "texto": "Un procedimiento realizado el lunes 21 de diciembre en Mar del Plata terminó con la detención de un adulto investigado por un asalto cometido en Rauch el 12 de septiembre. La información oficial difundida el martes indica que la investigación está bajo la órbita judicial de Azul.\n\nParticiparon policías de Rauch, Las Flores y Mar del Plata. Durante el allanamiento se recogieron elementos de interés para la causa. El detenido quedó a disposición judicial y se anunció su traslado a Rauch. La medida no implica una declaración de culpabilidad.",
+  "fuentes": [
+    {
+      "nombre": "El Diario de Rauch",
+      "url": "https://eldiarioderauch.com.ar/en-mar-del-plata-detuvieron-a-un-hombre-involucrado-en-un-asalto-en-banda-a-un-rauchense/"
+    }
+  ],
+  "fecha": "2026-12-23T03:13:05-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "ruta-88-reclamo-tribunales-20261223",
+  "titulo": "Familias de víctimas de la Ruta 88 convocan a una nueva marcha frente a Tribunales",
+  "bajada": "La movilización está prevista para este miércoles a las 10 en Brown y Tucumán.",
+  "categoria": "justicia",
+  "texto": "Los familiares de dos víctimas de un choque en la Ruta 88 convocaron a una movilización para este miércoles 23 de diciembre frente a los Tribunales de Mar del Plata. La convocatoria, difundida el martes, busca mantener visible el reclamo de justicia por el siniestro ocurrido cerca del santuario de la Difunta Correa.\n\nSegún la cobertura de 0223, el conductor investigado recuperó la libertad tras una caución de 500.000 pesos y continúa imputado. La excarcelación no equivale al cierre del expediente ni a una absolución. La concentración fue anunciada para las 10.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-22-17-3-0-tragedia-en-la-ruta-88-familiares-de-jesi-y-agus-vuelven-a-marchar-para-exigir-justicia"
+    }
+  ],
+  "fecha": "2026-12-23T03:13:05-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
   "id": "san-jacinto-mondial-recuperada-gps-20261222",
   "titulo": "Una moto robada en el centro fue localizada en San Jacinto",
   "bajada": "El rastreo satelital orientó un allanamiento de urgencia y la Justicia investiga un posible encubrimiento.",
