@@ -4,6 +4,86 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "robo-automotor-21-preventivas-20261224",
+  "titulo": "Robo automotor: 21 imputados seguirán detenidos mientras avanza la causa",
+  "bajada": "Una resolución judicial conocida el miércoles amplía el seguimiento de una investigación que reúne más de 60 expedientes.",
+  "categoria": "justicia",
+  "fecha": "2026-12-24T07:13:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "El Juzgado de Garantías N.º 3 dispuso la prisión preventiva de 21 personas investigadas por su presunta participación en una organización dedicada al robo y la comercialización ilegal de vehículos. La decisión fue difundida el 23 de diciembre por 0223.\n\nLa magistrada también ordenó liberar a otro imputado, sujeto a que no existan impedimentos legales, y rechazó una solicitud fiscal de prohibición de celulares en prisión. La medida cautelar no constituye una condena y la investigación continúa.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-15-5-0-megaoperativo-dictan-prision-preventiva-para-21-acusados-de-integrar-la-banda-que-robaba-autos-en-mar-del-plata"
+    }
+  ],
+  "imagen": ""
+},
+{
+  "id": "centro-allanamientos-estupefacientes-20261224",
+  "titulo": "Dos allanamientos y un detenido en una investigación por venta de drogas",
+  "bajada": "La pesquisa comenzó en octubre y culminó con procedimientos policiales el martes 22 de diciembre.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-24T07:13:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "Una investigación por presunta comercialización de estupefacientes en Mar del Plata derivó en dos allanamientos el 22 de diciembre. Los procedimientos fueron autorizados por el Juzgado de Garantías N.º 5 a pedido de la fiscalía especializada.\n\nLos efectivos secuestraron sustancias, dinero y un vehículo que habría sido utilizado para distribuir drogas. Un hombre de 54 años quedó a disposición de la Justicia. Las actuaciones fueron difundidas el miércoles 23 y no implican una declaración de culpabilidad.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-15-14-0-cocaina-marihuana-y-dolares-detuvieron-a-un-hombre-acusado-de-repartir-droga-por-delivery-en-el-centro"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/cae-un-hombre-que-hacia-delivery-de-droga-en-el-centro-de-la-ciudad/"
+    }
+  ],
+  "imagen": ""
+},
+{
+  "id": "zona-norte-allanamiento-amenazas-20261224",
+  "titulo": "Una denuncia por amenazas familiares derivó en un allanamiento en la zona norte",
+  "bajada": "La fiscalía notificó al investigado de la causa y se iniciaron actuaciones separadas por el hallazgo de cannabis.",
+  "categoria": "seguridad",
+  "fecha": "2026-12-24T07:13:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "Personal de la Comisaría Decimoquinta realizó un allanamiento el miércoles 23 de diciembre tras una denuncia por amenazas durante una reunión familiar. La denunciante manifestó que su cuñado habría exhibido un arma de fuego.\n\nSegún 0223 y Radio Brisas, durante el procedimiento se secuestraron siete plantas de cannabis. La fiscalía dispuso notificar al investigado sin restringir su libertad y el área especializada inició actuaciones independientes por el hallazgo. No se ha informado una condena.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-18-7-0-denuncio-a-su-cunado-por-amenazarla-con-un-arma-allanaron-su-casa-y-secuestraron-siete-plantas-de-marihuana"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/23/119260-un-allanamiento-por-amenazas-termino-con-el-secuestro-de-plantas-de-marihuana"
+    }
+  ],
+  "imagen": ""
+},
+{
+  "id": "navidad-servicios-guardias-20261224",
+  "titulo": "Nochebuena y Navidad: qué servicios esenciales mantienen sus guardias",
+  "bajada": "El cronograma municipal contempla atención sanitaria, seguridad y cambios en la recolección de residuos.",
+  "categoria": "ciudad",
+  "fecha": "2026-12-24T07:13:42-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "texto": "Durante el 24 y el 25 de diciembre se mantendrán guardias municipales de salud, seguridad, atención social y OSSE, según el cronograma comunicado el miércoles. Los centros de salud Ameghino, Batán, La Peregrina, Playa Serena y Oñativia permanecerán abiertos también durante el fin de semana.\n\nLa recolección de residuos será diurna el jueves y nocturna el viernes. Ante una emergencia policial corresponde llamar al 911. Se recomienda consultar el cronograma completo antes de concurrir a una dependencia municipal.",
+  "fuentes": [
+    {
+      "nombre": "Punto Noticias",
+      "url": "https://puntonoticias.com/cronograma-de-servicios-municipales-en-visperas-de-navidad-3/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-14-44-0-navidad-en-mar-del-plata-como-funcionaran-los-servicios-municipales-el-24-y-25-de-diciembre"
+    }
+  ],
+  "imagen": ""
+},
+{
   "id": "constitucion-mondial-recuperada-febrero-20261223",
   "titulo": "Recuperaron en avenida Constitución una moto buscada desde febrero",
   "bajada": "Un control policial en la zona norte permitió localizar una Mondial 110 denunciada como sustraída diez meses atrás.",
