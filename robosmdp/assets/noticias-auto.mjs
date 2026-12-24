@@ -4,6 +4,69 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "bosque-peralta-ramos-tentativa-femicidio-20261224",
+  "titulo": "Una alerta al 911 permitió interrumpir un presunto intento de femicidio",
+  "bajada": "La Policía intervino en el Bosque Peralta Ramos y la Fiscalía dispuso el traslado del imputado a Batán.",
+  "categoria": "seguridad",
+  "texto": "Una intervención de la Comisaría Quinta en el Bosque Peralta Ramos terminó con un hombre de 63 años aprehendido. Según la información policial difundida el 23 de diciembre, los agentes acudieron tras un llamado de emergencia y encontraron a una mujer que estaba siendo agredida.\n\nLa Fiscalía N.º 1 inició una investigación por tentativa de femicidio y ordenó el traslado del imputado a una unidad penitenciaria. No se informó una sentencia. Ante una agresión en curso, corresponde llamar al 911; la línea 144 ofrece orientación.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-20-27-0-amenazaba-de-muerte-a-su-pareja-mientras-la-ahorcaba-fue-aprehendido-por-intento-de-femicidio"
+    },
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/atrapan-a-un-hombre-cuando-golpeaba-y-amenazaba-de-muerte-a-su-pareja/"
+    }
+  ],
+  "fecha": "2026-12-24T11:19:14-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "ruta-88-pericia-toxicologica-20261224",
+  "titulo": "Ruta 88: una pericia toxicológica contradice el resultado inicial de alcoholemia",
+  "bajada": "El análisis de sangre del conductor imputado dio negativo; la investigación por el choque fatal continúa.",
+  "categoria": "justicia",
+  "texto": "La investigación del siniestro del 29 de noviembre en la Ruta 88 incorporó un resultado que obliga a revisar la información inicial sobre el conductor imputado. Según las coberturas del 23 y 24 de diciembre, la Policía Científica no detectó alcohol ni las sustancias analizadas en su muestra de sangre, en contraste con el control inicial.\n\nLa diferencia deberá ser evaluada por la Fiscalía junto con las demás pruebas. El conductor continúa imputado por el siniestro que causó dos muertes y no existe una sentencia informada. Las pericias mecánicas también forman parte de la investigación.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-24-8-2-0-tragedia-en-la-ruta-88-el-imputado-dio-negativo-en-los-analisis-de-alcohol-y-drogas"
+    },
+    {
+      "nombre": "El Marplatense",
+      "url": "https://www.elmarplatense.com/tragedia-en-la-ruta-88-las-pericias-toxicologicas-al-conductor-imputado-dio-negativa"
+    }
+  ],
+  "fecha": "2026-12-24T11:19:14-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "batan-comprimidos-requisa-20261224",
+  "titulo": "Batán: investigan el hallazgo de 119 comprimidos durante un control de visitas",
+  "bajada": "La Fiscalía imputó a una mujer y dispuso su libertad; resta determinar la composición de los elementos secuestrados.",
+  "categoria": "seguridad",
+  "texto": "Un control de ingreso a la Unidad Penal N.º 15 de Batán derivó en una investigación judicial difundida el 23 de diciembre. Según la información policial publicada por 0223 y Radio Brisas, fueron secuestrados 119 comprimidos durante una requisa a una visitante.\n\nLa fiscalía especializada inició actuaciones por presunto suministro agravado de estupefacientes en grado de tentativa y dispuso la libertad de la imputada. La composición química de los comprimidos todavía no fue determinada, por lo que no corresponde afirmar que eran drogas ilegales.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-17-42-0-una-mujer-intento-ingresar-119-pastillas-a-la-carcel-de-batan-y-quedo-detenida"
+    },
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/policiales/"
+    }
+  ],
+  "fecha": "2026-12-24T11:19:14-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
   "id": "robo-automotor-21-preventivas-20261224",
   "titulo": "Robo automotor: 21 imputados seguirán detenidos mientras avanza la causa",
   "bajada": "Una resolución judicial conocida el miércoles amplía el seguimiento de una investigación que reúne más de 60 expedientes.",
