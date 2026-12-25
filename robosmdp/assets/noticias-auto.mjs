@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "barrio-belgrano-homicidio-nochebuena-20261225",
+  "titulo": "Barrio Belgrano: investigan una muerte violenta durante la víspera de Navidad",
+  "bajada": "Un hombre de 63 años falleció en el Hospital Interzonal tras sufrir una herida de bala. La Fiscalía busca esclarecer el homicidio.",
+  "categoria": "seguridad",
+  "texto": "La Justicia marplatense investiga la muerte de un hombre de 63 años ocurrida el 24 de diciembre. Las coberturas publicadas el 25 por La Capital y 0223 coinciden en que la víctima sufrió una herida de bala en una pierna y falleció tras ser trasladada al Hospital Interzonal General de Agudos.\n\nLa Capital sitúa el episodio en el barrio Belgrano, mientras que 0223 lo ubica genéricamente en la zona norte. La fiscal Florencia Salas dirige la investigación. Se esperan los resultados de la autopsia y todavía no se ha establecido públicamente la identidad del responsable ni el motivo del ataque. Las hipótesis difundidas no equivalen a conclusiones judiciales.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/mataron-de-un-disparo-en-una-pierna-a-un-hombre/"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-25-11-5-0-murio-un-hombre-de-63-anos-tras-recibir-un-disparo-en-la-vispera-de-navidad"
+    }
+  ],
+  "fecha": "2026-12-25T13:16:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
   "id": "playa-grande-recupero-kangoo-20261225",
   "titulo": "Recuperaron un utilitario sustraído en Playa Grande y hay dos investigados",
   "bajada": "La intervención policial permitió localizar el vehículo y recuperar pertenencias del damnificado.",
