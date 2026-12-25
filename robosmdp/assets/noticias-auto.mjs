@@ -4,6 +4,61 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "id": "playa-grande-recupero-kangoo-20261225",
+  "titulo": "Recuperaron un utilitario sustraído en Playa Grande y hay dos investigados",
+  "bajada": "La intervención policial permitió localizar el vehículo y recuperar pertenencias del damnificado.",
+  "categoria": "recuperados",
+  "texto": "Una denuncia por la sustracción de un utilitario estacionado en Aristóbulo del Valle al 3400 movilizó a efectivos de la Comisaría Novena. Las coberturas del 24 de diciembre indican que un testigo aportó imágenes a la investigación y que la Policía recuperó objetos del damnificado durante un procedimiento.\n\nLa camioneta apareció en la zona de Guanahani y Pescadores. Dos hombres fueron aprehendidos y quedaron a disposición de la Fiscalía de Flagrancia. No se informó una condena ni una resolución posterior sobre su situación procesal.",
+  "fuentes": [
+    {
+      "nombre": "Radio 10 Mar del Plata",
+      "url": "https://radio10mardelplata.com.ar/dos-hombres-fueron-aprehendidos-tras-robar-una-renault-kangoo-en-mar-del-plata/"
+    },
+    {
+      "nombre": "La Noticia 24",
+      "url": "https://lanoticia24.com/policiales/2026/12/24/le-robaron-la-kangoo-en-mar-del-plata-y-encontraron-su-paleta-de-padel-en-otro-auto/"
+    }
+  ],
+  "fecha": "2026-12-25T03:14:34-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "vivorata-recupero-vehiculos-20261225",
+  "titulo": "Una pesquisa por vehículos sustraídos en Mar del Plata llegó hasta Vivoratá",
+  "bajada": "Dos rodados con pedidos de secuestro fueron localizados durante un procedimiento rural.",
+  "categoria": "recuperados",
+  "texto": "La búsqueda de dos vehículos denunciados como sustraídos en Mar del Plata derivó en un allanamiento en jurisdicción de Vivoratá. Según la cobertura de 0223 del 24 de diciembre, los efectivos localizaron una camioneta Toyota y un utilitario Renault, además de documentación vinculada con una víctima.\n\nEl procedimiento también incorporó a la investigación un arma denunciada como robada décadas atrás. La fiscalía especializada en delitos contra la propiedad automotor dispuso pericias y la libertad de los dos investigados. Las actuaciones no equivalen a una condena.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-24-12-5-0-investigaban-un-robo-y-encontraron-un-arma-que-tenia-pedido-de-secuestro-hace-cuarenta-anos"
+    }
+  ],
+  "fecha": "2026-12-25T03:14:34-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+},
+{
+  "id": "parque-independencia-llaves-motos-20261225",
+  "titulo": "Parque Independencia: un hurto de diciembre derivó en un allanamiento",
+  "bajada": "La Policía secuestró varias llaves de motocicletas y la Justicia mantiene abierta la investigación.",
+  "categoria": "seguridad",
+  "texto": "Una investigación iniciada por la sustracción de una llave de motocicleta el 14 de diciembre motivó un procedimiento de la Comisaría Segunda en Parque Independencia. Las publicaciones del 24 de diciembre indican que se secuestraron distintas llaves, prendas y otros elementos de interés para la causa.\n\nLa Fiscalía N.º 7 dispuso notificar al sospechoso de la formación de una causa y este recuperó la libertad. Resta establecer si los objetos incautados tienen relación con otros episodios. Su hallazgo no demuestra por sí solo la comisión de otros delitos.",
+  "fuentes": [
+    {
+      "nombre": "La Bristol",
+      "url": "https://labristol.ar/allanaron-una-casa-por-el-robo-de-una-llave-de-moto-y-encontraron-mas-llaves-y-ropa/"
+    }
+  ],
+  "fecha": "2026-12-25T03:14:34-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": ""
+}, 
+{
   "id": "bosque-peralta-ramos-tentativa-femicidio-20261224",
   "titulo": "Una alerta al 911 permitió interrumpir un presunto intento de femicidio",
   "bajada": "La Policía intervino en el Bosque Peralta Ramos y la Fiscalía dispuso el traslado del imputado a Batán.",
