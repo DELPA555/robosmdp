@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-26T12:17:59-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "gaboto-entradera-tres-aprehendidos-20261226",
+  "titulo": "Robo de una caja fuerte en la zona sur: tres sospechosos aprehendidos",
+  "bajada": "La investigación por el asalto en Gaboto derivó en procedimientos en Chapadmalal y el secuestro de vehículos y otros elementos.",
+  "categoria": "seguridad",
+  "texto": "La investigación de un robo domiciliario en Gaboto al 3200 tuvo un avance conocido este sábado 26 de diciembre. Según los reportes policiales difundidos por medios locales, un grupo de personas ingresó por la fuerza a la propiedad y sustrajo una caja fuerte con 10.000 dólares y documentación.\n\nTres hombres fueron aprehendidos en la zona de Estancia Chapadmalal. Los procedimientos permitieron secuestrar dos vehículos y diversos objetos, cuya procedencia deberá establecerse. También se investiga una posible relación con un robo anterior en Divino Rostro. Intervienen la Comisaría Tercera y las fiscalías competentes. No hay sentencia ni confirmación pública de la recuperación del dinero. Las fuentes consultadas no precisan la fecha exacta del asalto.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/26/119463-cayo-parte-de-una-numerosa-banda-acusada-de-cometer-entraderas-y-secuestraron-joyas-y-dos-vehiculos"
+    },
+    {
+      "nombre": "Stella Maris Digital",
+      "url": "https://www.stellamarismdp.com/nota/2026-12-26-banda-entraderas-gaboto-3200-tres-detenidos-nueve-integrantes-estancia-chapadmalal-cruze-nivus-caja-fuerte"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-26T12:17:59-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "rivadavia-pampa-procedimiento-20261226",
+  "titulo": "Un procedimiento en Rivadavia y La Pampa terminó con un aprehendido",
+  "bajada": "La Policía secuestró un arma y estupefacientes durante una intervención conocida este sábado.",
+  "categoria": "seguridad",
+  "texto": "Un operativo del Comando de Patrullas en Rivadavia y La Pampa derivó en la aprehensión de un hombre de 31 años, según informaron Radio Brisas y Radio 10 el 26 de diciembre. Los efectivos reportaron haber observado un intercambio de dinero y, durante la intervención, secuestraron un arma de fuego, cocaína y otros elementos.\n\nLa Fiscalía de Flagrancia dispuso su alojamiento en la Unidad Penal 44 por la investigación vinculada al arma. La fiscalía especializada en estupefacientes inició actuaciones separadas. No se informó una condena ni se ha establecido judicialmente que existiera comercialización de drogas.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/26/119469-lo-detienen-en-rivadavia-y-la-pampa-con-cocaina-un-revolver-y-una-balanza-digital"
+    },
+    {
+      "nombre": "Radio 10",
+      "url": "https://radio10mardelplata.com.ar/aprehendieron-a-un-hombre-con-cocaina-un-arma-y-dinero-en-efectivo-en-mar-del-plata/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-26T04:16:48-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
