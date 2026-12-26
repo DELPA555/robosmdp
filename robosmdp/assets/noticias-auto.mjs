@@ -4,11 +4,53 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
-  "id": "barrio-belgrano-homicidio-nochebuena-20261225",
-  "titulo": "Barrio Belgrano: investigan una muerte violenta durante la víspera de Navidad",
-  "bajada": "Un hombre falleció en el Hospital Interzonal tras sufrir una herida de bala. La Fiscalía busca esclarecer el homicidio.",
+  "fecha": "2026-12-26T04:16:48-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "navidad-dos-heridos-higa-20261226",
+  "titulo": "Dos episodios violentos durante Navidad terminaron en la guardia del HIGA",
+  "bajada": "Una joven con una lesión de arma blanca y un hombre herido de bala fueron atendidos tras hechos en distintos sectores de la ciudad.",
   "categoria": "seguridad",
-  "texto": "La Justicia marplatense investiga la muerte de un hombre ocurrida el 24 de diciembre. Las coberturas publicadas el 25 por La Capital y 0223 coinciden en que la víctima sufrió una herida de bala en una pierna y falleció tras ser trasladada al Hospital Interzonal General de Agudos.\n\nLa Capital sitúa el episodio en el barrio Belgrano, mientras que 0223 lo ubica genéricamente en la zona norte. La fiscal Florencia Salas dirige la investigación. Se esperan los resultados de la autopsia y todavía no se ha establecido públicamente la identidad del responsable ni el motivo del ataque. Las hipótesis difundidas no equivalen a conclusiones judiciales.\n\nActualización editorial del 25 de diciembre: las fuentes difieren sobre la edad de la víctima. La Capital informa 42 años y 0223, 63. Se omite ese dato hasta contar con confirmación oficial.",
+  "texto": "Durante los festejos navideños, el Hospital Interzonal recibió a dos personas lesionadas en episodios distintos. Radio Brisas informó el 25 de diciembre que una joven llegó antes de la medianoche tras un hecho en Río de la Plata al 1000. Horas después ingresó un hombre herido de bala, procedente de la zona de Sicilia Bis al 7300.\n\nAmbos llegaron por medios particulares. QZ Noticias también informó los dos ingresos. No se conocen las circunstancias completas, si hubo detenidos ni la evolución clínica de los pacientes. No hay elementos para vincular ambos episodios entre sí.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/25/119430-una-joven-apunalada-y-un-hombre-baleado-ingresaron-al-higa-durante-las-ultimas-horas"
+    },
+    {
+      "nombre": "QZ Noticias",
+      "url": "https://www.qznoticias.com/policiales/un-hombre-murio-tras-ser-baleado-mientras-preparaba-un-asado-en-la-vereda"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-26T04:16:48-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "expulsion-condenado-narcotrafico-20261226",
+  "titulo": "Expulsaron a un condenado por dirigir una red de narcotráfico en Mar del Plata",
+  "bajada": "La medida migratoria ejecutada por la Policía Federal incluye una prohibición permanente de regresar a la Argentina.",
+  "categoria": "justicia",
+  "texto": "El Ministerio de Seguridad Nacional comunicó el 23 de diciembre que se concretó el traslado a Perú de un hombre condenado por la Justicia Federal marplatense a 17 años de prisión por dirigir una organización de distribución de drogas.\n\nLa decisión migratoria había sido adoptada en noviembre con intervención judicial. El comunicado también señala que el condenado registraba otra sentencia por robo agravado. La investigación estableció que mantenía actividad delictiva desde prisión, un antecedente relevante para evaluar los controles penitenciarios. La expulsión no equivale a una absolución.",
+  "fuentes": [
+    {
+      "nombre": "Ministerio de Seguridad Nacional",
+      "url": "https://www.argentina.gob.ar/noticias/la-pfa-expulso-peru-bolongo-narco-condenado-por-narcotrafico-y-con-prohibicion-permanente"
+    },
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-23-20-16-0-expulsaron-a-peru-a-un-narco-condenado-por-vender-cocaina-y-drogas-sinteticas-en-mar-del-plata"
+    }
+  ]
+},
+{
+  "id": "barrio-belgrano-homicidio-nochebuena-20261225",
+  "titulo": "Crimen de Nochebuena en barrio Belgrano: el sospechoso quedó detenido",
+  "bajada": "La fiscal confirmó que el investigado se presentó ante la DDI. Los nuevos testimonios modifican la reconstrucción inicial.",
+  "categoria": "seguridad",
+  "texto": "La Justicia marplatense investiga la muerte de un hombre ocurrida el 24 de diciembre. Las coberturas publicadas el 25 por La Capital y 0223 coinciden en que la víctima sufrió una herida de bala en una pierna y falleció tras ser trasladada al Hospital Interzonal General de Agudos.\n\nLa Capital sitúa el episodio en el barrio Belgrano, mientras que 0223 lo ubica genéricamente en la zona norte. La fiscal Florencia Salas dirige la investigación. Se esperan los resultados de la autopsia y todavía no se ha establecido públicamente la identidad del responsable ni el motivo del ataque. Las hipótesis difundidas no equivalen a conclusiones judiciales.\n\nActualización editorial del 25 de diciembre: las fuentes difieren sobre la edad de la víctima. La Capital informa 42 años y 0223, 63. Se omite ese dato hasta contar con confirmación oficial.\n\nActualización del 26 de diciembre: La Capital informó la noche del 25, con confirmación de la fiscal, que el sospechoso se presentó ante la DDI y quedó detenido. La nueva reconstrucción sitúa el episodio en una carnicería y apunta a una discusión previa. Se prevé que comparezca ante la fiscalía este sábado. No existe una condena y las circunstancias siguen bajo investigación.",
   "fuentes": [
     {
       "nombre": "La Capital",
@@ -17,6 +59,10 @@ export const AUTOMATICAS = [
     {
       "nombre": "0223",
       "url": "https://www.0223.com.ar/nota/2026-12-25-11-5-0-murio-un-hombre-de-63-anos-tras-recibir-un-disparo-en-la-vispera-de-navidad"
+    },
+    {
+      "nombre": "La Capital — actualización judicial",
+      "url": "https://www.lacapitalmdp.com/se-entrego-el-acusado-de-asesinar-a-salvador-arredondo-en-el-barrio-belgrano/"
     }
   ],
   "fecha": "2026-12-25T13:16:23-03:00",
