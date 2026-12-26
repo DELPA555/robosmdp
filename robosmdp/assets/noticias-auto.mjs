@@ -6,9 +6,9 @@ export const AUTOMATICAS = [
 {
   "id": "barrio-belgrano-homicidio-nochebuena-20261225",
   "titulo": "Barrio Belgrano: investigan una muerte violenta durante la víspera de Navidad",
-  "bajada": "Un hombre de 63 años falleció en el Hospital Interzonal tras sufrir una herida de bala. La Fiscalía busca esclarecer el homicidio.",
+  "bajada": "Un hombre falleció en el Hospital Interzonal tras sufrir una herida de bala. La Fiscalía busca esclarecer el homicidio.",
   "categoria": "seguridad",
-  "texto": "La Justicia marplatense investiga la muerte de un hombre de 63 años ocurrida el 24 de diciembre. Las coberturas publicadas el 25 por La Capital y 0223 coinciden en que la víctima sufrió una herida de bala en una pierna y falleció tras ser trasladada al Hospital Interzonal General de Agudos.\n\nLa Capital sitúa el episodio en el barrio Belgrano, mientras que 0223 lo ubica genéricamente en la zona norte. La fiscal Florencia Salas dirige la investigación. Se esperan los resultados de la autopsia y todavía no se ha establecido públicamente la identidad del responsable ni el motivo del ataque. Las hipótesis difundidas no equivalen a conclusiones judiciales.",
+  "texto": "La Justicia marplatense investiga la muerte de un hombre ocurrida el 24 de diciembre. Las coberturas publicadas el 25 por La Capital y 0223 coinciden en que la víctima sufrió una herida de bala en una pierna y falleció tras ser trasladada al Hospital Interzonal General de Agudos.\n\nLa Capital sitúa el episodio en el barrio Belgrano, mientras que 0223 lo ubica genéricamente en la zona norte. La fiscal Florencia Salas dirige la investigación. Se esperan los resultados de la autopsia y todavía no se ha establecido públicamente la identidad del responsable ni el motivo del ataque. Las hipótesis difundidas no equivalen a conclusiones judiciales.\n\nActualización editorial del 25 de diciembre: las fuentes difieren sobre la edad de la víctima. La Capital informa 42 años y 0223, 63. Se omite ese dato hasta contar con confirmación oficial.",
   "fuentes": [
     {
       "nombre": "La Capital",
