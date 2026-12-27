@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-27T16:19:23-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "centro-fatal-siniestro-movil-policial-20261227",
+  "titulo": "Una agente murió durante un servicio de emergencia en el centro",
+  "bajada": "La Justicia investiga el choque y vuelco de un móvil policial en Belgrano y La Rioja. Otra agente recibió asistencia médica.",
+  "categoria": "seguridad",
+  "texto": "Un servicio de emergencia terminó en tragedia durante la madrugada del domingo 27 de diciembre en el centro marplatense. Un móvil policial colisionó con un automóvil y volcó. Una de las agentes falleció después de ser trasladada a un hospital; su compañera resultó herida.\n\nLa Fiscalía inició actuaciones por homicidio culposo, según informó La Capital. El control de alcoholemia de la conductora del automóvil fue negativo. Las pericias deberán esclarecer la mecánica del choque y las eventuales responsabilidades. La apertura de la causa no implica una condena.",
+  "fuentes": [
+    {
+      "nombre": "La Capital",
+      "url": "https://www.lacapitalmdp.com/fallecio-una-mujer-policia-al-chocar-y-volcar-el-patrullero-en-el-que-iba-a-una-emergencia/"
+    },
+    {
+      "nombre": "LU24",
+      "url": "https://www.lu24.com.ar/policiales/murio-un-sargento-de-caballeria-tresarroyense-en-un-choque-en-mar-del-plata"
+    }
+  ]
+},
+{
   "fecha": "2026-12-27T07:19:46-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
