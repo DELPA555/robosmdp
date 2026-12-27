@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-27T07:19:46-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "libertad-brandsen-228-estupefacientes-20261227",
+  "titulo": "Barrio Libertad: un control policial abrió una causa por presunta venta de drogas",
+  "bajada": "La intervención en Brandsen y 228 terminó con una aprehensión y el secuestro de cocaína, dinero y una moto.",
+  "categoria": "seguridad",
+  "texto": "Un control policial realizado el 25 de diciembre en el barrio Libertad derivó en una investigación judicial. Dos medios locales informaron el sábado 26 que personal de la División GPM Atlántica interceptó a un motociclista de 26 años en la zona de Brandsen y 228.\n\nSegún los reportes del procedimiento, se incautaron 319 envoltorios de cocaína, con un peso informado de 72,15 gramos, además de 214.000 pesos y el vehículo. La Fiscalía de Estupefacientes intervino por una presunta infracción vinculada a la comercialización de drogas. Esa calificación corresponde a una investigación, no a una condena. No se conoce una resolución judicial posterior en las fuentes consultadas.",
+  "fuentes": [
+    {
+      "nombre": "QZ Noticias",
+      "url": "https://www.qznoticias.com/policiales/detuvieron-a-un-motociclista-con-319-envoltorios-de-cocaina"
+    },
+    {
+      "nombre": "Noticias Mar del Plata",
+      "url": "https://noticiasmardelplata.com/circulaba-en-moto-con-319-envoltorios-de-cocaina-listos-para-vender/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-26T12:17:59-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
