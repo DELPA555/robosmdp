@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-28T15:14:28-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "taxis-remises-dictamen-doble-comision-20261228",
+  "titulo": "El aumento de taxis y remises superó dos comisiones del Concejo",
+  "bajada": "La propuesta fija la ficha en $190 y la bajada de bandera diurna en $2.850. Todavía no se confirmó su entrada en vigencia.",
+  "categoria": "ciudad",
+  "texto": "El debate por el costo del transporte individual avanzó este lunes 28 de diciembre en General Pueyrredon. Según La Tecla Mar del Plata, las comisiones de Movilidad Urbana y Legislación respaldaron la actualización solicitada por las entidades del sector.\n\nEl esquema propuesto establece una ficha de $190 por cada 160 metros y una bajada de bandera diurna de $2.850. El tratamiento en comisión no implica por sí mismo que los pasajeros deban pagar esos valores desde hoy. Resta verificar la decisión definitiva y la fecha de aplicación antes de considerar vigente la nueva tarifa.",
+  "fuentes": [
+    {
+      "nombre": "La Tecla Mar del Plata — dictámenes de comisión",
+      "url": "https://www.lateclamardelplata.com.ar/68281-taxis-y-remises-el-aumento-de-tarifas-paso-el-filtro-de-las-comisiones"
+    },
+    {
+      "nombre": "La Tecla Mar del Plata — agenda legislativa",
+      "url": "https://www.lateclamardelplata.com.ar/68250-el-concejo-abre-la-ultima-semana-del-ano-con-movilidad-y-legislacion"
+    }
+  ]
+},
+{
   "fecha": "2026-12-28T09:10:20-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
