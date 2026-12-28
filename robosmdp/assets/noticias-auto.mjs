@@ -4,6 +4,61 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-27T21:12:11-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "los-andes-busqueda-baltasar-20261227",
+  "titulo": "Buscan a un joven del barrio Los Andes desde Navidad",
+  "bajada": "La familia de Baltasar Peralta Martínez denunció su desaparición ante la Comisaría Cuarta y solicita colaboración ciudadana.",
+  "categoria": "comunidad",
+  "texto": "La búsqueda de Baltasar Peralta Martínez, de 25 años, fue difundida este domingo 27 de diciembre por 0223. Según el relato familiar, el joven salió de su vivienda del barrio Los Andes durante la madrugada del 25 de diciembre y desde entonces no se comunicó con sus allegados. Se desplazaba en un Ford Fiesta bordó.\n\nLa familia radicó una denuncia en la Comisaría Cuarta. Quienes tengan información pueden aportarla a las autoridades. No hay elementos publicados que permitan afirmar que se haya cometido un delito. La búsqueda deberá actualizarse cuando se conozcan novedades oficiales.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-27-18-52-0-salio-de-su-casa-despues-del-brindis-de-navidad-y-no-volvio-buscan-a-un-joven-de-25-anos"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-27T21:12:11-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "colinas-moto-pedido-secuestro-20261227",
+  "titulo": "Interceptaron una moto buscada por la Justicia en Colinas",
+  "bajada": "Un procedimiento policial en Colinas de Peralta Ramos derivó en una aprehensión por presunto encubrimiento.",
+  "categoria": "recuperados",
+  "texto": "Un motociclista de 49 años fue interceptado por personal de Inteligencia Criminal en Colinas de Peralta Ramos, según informó 0223 este domingo 27 de diciembre. La consulta sobre el vehículo reveló que existía una orden de secuestro vinculada con una investigación por hurto agravado.\n\nEl conductor fue aprehendido en el marco de una causa por presunto encubrimiento. La intervención no permite atribuirle automáticamente el hurto original ni implica una condena. No se informó en la fuente consultada si la motocicleta ya fue restituida a su propietario.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-27-9-20-0-circulaba-en-una-moto-con-pedido-de-secuestro-y-sin-papeles-fue-aprehendido"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-27T21:12:11-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "costa-prevencion-nocturna-utoi-20261227",
+  "titulo": "Refuerzan la prevención de conflictos en la noche marplatense",
+  "bajada": "La UTOI inició dispositivos de acompañamiento del público durante el egreso de locales bailables de la costa.",
+  "categoria": "seguridad",
+  "texto": "Durante la madrugada del domingo 27 de diciembre se realizaron intervenciones preventivas en el corredor nocturno de Mar del Plata. Radio Brisas informó que la Unidad Táctica de Operaciones Inmediatas acompañó la salida del público en La Normandina, Bruto y Quba, y realizó tareas preventivas en la apertura de Umano.\n\nLa modalidad incluye organizar el egreso por etapas para reducir enfrentamientos y facilitar el regreso de los asistentes. La medida adquiere relevancia ante el aumento de visitantes durante el verano. Todavía no se difundieron indicadores que permitan evaluar sus resultados.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas",
+      "url": "https://www.infobrisas.com/noticias/2026/12/27/119511-comenzaron-los-operativos-especiales-para-acompanar-a-los-jovenes-en-la-salida-de-los-boliches"
+    },
+    {
+      "nombre": "La Noticia 1",
+      "url": "https://www.lanoticia1.com/noticia/una-postal-inedita-en-mar-del-plata-asi-son-los-nuevos-operativos-a-la-salida-de-los-boliches-para-prevenir-disturbios"
+    }
+  ]
+},
+{
   "fecha": "2026-12-27T16:19:23-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
