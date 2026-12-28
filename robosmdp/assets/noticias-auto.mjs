@@ -4,6 +4,23 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-28T09:10:20-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "villa-primera-sw4-recupero-20261228",
+  "titulo": "Recuperaron una camioneta buscada desde el 12 de diciembre tras una persecución",
+  "bajada": "El operativo terminó en Villa Primera con un joven aprehendido y vehículos dañados.",
+  "categoria": "recuperados",
+  "texto": "Una camioneta Toyota SW4 con pedido de secuestro vigente desde el 12 de diciembre fue interceptada en la zona norte de Mar del Plata. El procedimiento terminó en Ayacucho al 4600, con una colisión que involucró a un móvil policial y un vehículo estacionado, según informó 0223 este lunes 28 de diciembre a las 8:58.\n\nUn joven de 18 años quedó aprehendido. La recuperación del rodado constituye un avance, aunque no permite atribuir al sospechoso el robo original sin una investigación judicial. Resta conocer las medidas de la fiscalía y si el vehículo fue restituido a su propietario.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2026-12-28-8-58-0-tension-en-villa-primera-tremenda-persecucion-choque-y-un-detenido"
+    }
+  ]
+},
+{
   "fecha": "2026-12-27T21:12:11-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
