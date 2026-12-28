@@ -4,6 +4,23 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-28T19:19:06-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "busqueda-jesus-ybarra-temporada-20261228",
+  "titulo": "Piden colaboración para localizar a un trabajador de temporada",
+  "bajada": "La Policía de Santiago del Estero difundió una búsqueda de paradero de un joven de 26 años vinculado a Mar del Plata.",
+  "categoria": "comunidad",
+  "texto": "La familia de Jesús Nazareno Ybarra intenta restablecer contacto con el joven, que había viajado a General Pueyrredon por motivos laborales. Según el pedido policial difundido por 0223 este lunes a las 18:10, la última comunicación familiar fue el 6 de diciembre.\n\nSus allegados señalaron que había trabajado en la zona de Sierra de los Padres. La División Búsqueda de Personas de Santiago del Estero interviene a partir de la presentación de su madre. Quienes dispongan de información pueden acudir a la dependencia policial más cercana. No se informó evidencia de un delito ni se confirmó su ubicación actual.",
+  "fuentes": [
+    {
+      "nombre": "0223 — difusión del pedido policial y consulta familiar",
+      "url": "https://www.0223.com.ar/nota/2026-12-28-18-10-0-buscan-a-un-joven-de-26-anos-que-llego-de-santiago-del-estero-y-desaparecio-en-mar-del-plata"
+    }
+  ]
+},
+{
   "fecha": "2026-12-28T15:14:28-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
