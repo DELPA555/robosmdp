@@ -4,6 +4,31 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-28T23:17:39-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "el-martillo-investigacion-grooming-20261228",
+  "titulo": "El Martillo: investigan un caso de grooming tras dos aprehensiones",
+  "bajada": "La fiscalía especializada en delitos sexuales interviene por contactos digitales denunciados por familiares de dos menores.",
+  "categoria": "seguridad",
+  "texto": "La intervención de familiares y vecinos en el barrio El Martillo derivó en un procedimiento policial contra dos adultos investigados por presuntos contactos con menores a través de plataformas digitales. Los medios locales difundieron el caso el 28 de diciembre; 0223 situó el encuentro acordado el día 24.\n\nLa fiscalía especializada a cargo de Graciela Trill dispuso el traslado de los sospechosos a la Unidad Penal 44, según los reportes consultados. La investigación deberá establecer las responsabilidades individuales. No se conoce una sentencia ni la versión de las defensas.\n\nAnte una sospecha de grooming, es importante preservar las conversaciones y denunciar ante las autoridades, sin difundir imágenes o identidades de menores ni confrontar a los sospechosos.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — procedimiento e intervención fiscal",
+      "url": "https://www.lacapitalmdp.com/fueron-a-encontrarse-con-dos-menores-de-11-y-12-anos-y-terminaron-detenidos-en-el-martillo/"
+    },
+    {
+      "nombre": "0223 — información del caso y prevención",
+      "url": "https://www.0223.com.ar/nota/2026-12-28-12-4-0-chateaban-con-dos-nenas-con-fines-sexuales-pero-fueron-atrapados-por-los-vecinos-los-desfiguraron"
+    },
+    {
+      "nombre": "El Marplatense — corroboración del procedimiento",
+      "url": "https://www.elmarplatense.com/aprehendieron-a-dos-hombres-acusados-de-contactar-a-ninas-por-redes-sociales-con-fines-sexuales"
+    }
+  ]
+},
+{
   "fecha": "2026-12-28T19:19:06-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
