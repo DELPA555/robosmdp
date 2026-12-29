@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-29T18:18:05-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "mario-bravo-homicidio-trabajador-municipal-20261229",
+  "titulo": "Crimen en la zona sur: asesinaron a un trabajador municipal en un cajero",
+  "bajada": "La Justicia investiga el homicidio ocurrido este martes en avenida Mario Bravo. Existen versiones contrapuestas sobre el móvil.",
+  "categoria": "seguridad",
+  "texto": "Mar del Plata atraviesa una nueva jornada de duelo por el homicidio de un trabajador de Tránsito municipal, ocurrido el 29 de diciembre en una cabina bancaria de avenida Mario Bravo y Rondeau. La investigación busca identificar a los responsables y esclarecer el motivo del ataque.\n\nBanco Provincia confirmó el fallecimiento de su cliente y comunicó que entregó información y evidencia a la Justicia. La cobertura de Clarín atribuye a la fiscal Constanza Mandagarán una calificación inicial vinculada al robo, mientras El Día difundió una versión policial que cuestiona esa hipótesis. Por ello, el móvil no puede darse por establecido. Tampoco surge de estas fuentes una detención confirmada.\n\nDesde Robos MDP expresamos nuestras condolencias a los allegados de la víctima y reclamamos el esclarecimiento del crimen.",
+  "fuentes": [
+    {
+      "nombre": "Clarín — investigación y comunicado bancario",
+      "url": "https://www.clarin.com/policiales/salidera-mortal-mar-plata-asesinaron-balazos-empleado-municipal-cajero-automatico_0_ZwsNx7ialy.html"
+    },
+    {
+      "nombre": "El Día — versión policial alternativa",
+      "url": "https://www.eldia.com/policiales/mar-del-plata-asesinaron-a-un-hombre-de-58-anos-dentro-de-un-cajero-del-banco-provinci-policiales_1798573614"
+    }
+  ]
+},
+{
   "fecha": "2026-12-28T23:17:39-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
