@@ -4,6 +4,23 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-30T12:13:19-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "olazabal-secuestro-arma-20261230",
+  "titulo": "Secuestran un arma sin documentación durante un control en Olazábal",
+  "bajada": "Un hombre de 32 años fue aprehendido durante un procedimiento del Comando de Patrullas.",
+  "categoria": "seguridad",
+  "texto": "Un control policial en Olazábal al 2600 terminó con el secuestro de un arma de fuego y la intervención de la Justicia. Según informó 0223 este miércoles 30 de diciembre a las 11:30, los efectivos identificaron a un hombre de 32 años que no presentó documentación que acreditara la tenencia legal del arma hallada entre sus pertenencias.\n\nEl hombre fue trasladado a la Unidad Penal 44 por disposición judicial. La investigación deberá determinar su responsabilidad; el procedimiento no equivale a una condena ni acredita su participación en otros delitos.",
+  "fuentes": [
+    {
+      "nombre": "0223 — procedimiento policial",
+      "url": "https://www.0223.com.ar/nota/2026-12-30-11-30-0-lo-interceptaron-en-la-calle-y-descubrieron-que-llevaba-un-arma-de-fuego"
+    }
+  ]
+},
+{
   "fecha": "2026-12-30T00:18:49-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
