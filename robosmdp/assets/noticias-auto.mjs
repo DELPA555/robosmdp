@@ -4,6 +4,23 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-30T16:10:19-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "independencia-restitucion-la-finca-20261230",
+  "titulo": "Restituyeron un inmueble patrimonial de avenida Independencia",
+  "bajada": "Una orden judicial permitió recuperar el chalet La Finca; dos personas quedaron imputadas por presunta usurpación.",
+  "categoria": "justicia",
+  "texto": "Una intervención de la DDI permitió devolver a su propietario un inmueble de valor patrimonial situado en Independencia al 1200. Según informó 0223 el 30 de diciembre, la investigación se inició por una denuncia de ocupación y una presunta agresión al encargado.\n\nLa UFI 12 intervino en el trámite que culminó con la restitución judicial. Dos adultos fueron aprehendidos e imputados. La medida sobre el inmueble no constituye una condena penal; las responsabilidades individuales deberán resolverse en la causa. No se obtuvo una versión de los imputados.",
+  "fuentes": [
+    {
+      "nombre": "0223 — restitución judicial",
+      "url": "https://www.0223.com.ar/nota/2026-12-30-14-29-0-desalojaron-un-historico-chalet-de-mar-del-plata-tras-meses-de-usurpacion"
+    }
+  ]
+},
+{
   "fecha": "2026-12-30T12:13:19-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
