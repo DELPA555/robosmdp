@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-30T00:18:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "batan-colmenar-moto-motores-20261230",
+  "titulo": "Batán: recuperan una moto y secuestran motores sin identificación",
+  "bajada": "La investigación por un hurto derivó en un allanamiento en El Colmenar y una imputación por presunto encubrimiento.",
+  "categoria": "recuperados",
+  "texto": "Una investigación por la sustracción de una motocicleta denunciada en noviembre desembocó en un procedimiento de la Comisaría Octava en El Colmenar, Batán. La Capital informó el 29 de diciembre que se recuperó una Yamaha FZ con pedido de secuestro y se incautaron dos motores con numeraciones eliminadas.\n\nUn hombre de 25 años quedó imputado. La procedencia de las piezas y las responsabilidades deberán establecerse judicialmente. El hallazgo no acredita por sí mismo una condena ni permite determinar cuántos otros vehículos pudieron estar involucrados.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — procedimiento policial",
+      "url": "https://www.lacapitalmdp.com/descubren-un-taller-clandestino-en-batan-secuestraron-autopartes-y-una-moto/"
+    }
+  ]
+},
+{
+  "fecha": "2026-12-30T00:18:49-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "punta-mogotes-egresados-denuncia-20261230",
+  "titulo": "Familias reclaman más de $18 millones por una fiesta de egresados cancelada",
+  "bajada": "La celebración prevista para el 29 de diciembre en Punta Mogotes no se realizó y los padres denunciaron una presunta estafa.",
+  "categoria": "seguridad",
+  "texto": "Un grupo de familias marplatenses reclama la devolución del dinero destinado a una celebración de fin de curso que no se concretó. Radio 10 y Punto Noticias informaron el 29 de diciembre que los padres contabilizaron 121 entradas de $150.000, equivalentes a $18.150.000.\n\nLa abogada de las familias declaró a Radio Brisas que se radicó una denuncia policial. Los reclamantes aseguran disponer de comprobantes de pago. La existencia de un incumplimiento contractual no demuestra automáticamente una estafa: corresponde a la Justicia determinar si hubo delito. Las fuentes consultadas no incluyen una respuesta directa de la organizadora ni una resolución judicial.",
+  "fuentes": [
+    {
+      "nombre": "Radio Brisas — entrevista a la abogada",
+      "url": "https://www.infobrisas.com/noticias/2026/12/29/119805-pagaron-una-fiesta-de-egresados-y-les-cancelaron-un-dia-antes-denuncian-estafa"
+    },
+    {
+      "nombre": "Radio 10 — monto reclamado",
+      "url": "https://radio10mardelplata.com.ar/presunta-estafa-por-18-millones-20-egresados-se-quedaron-sin-fiesta-a-horas-del-festejo-en-mar-del-plata/"
+    },
+    {
+      "nombre": "Punto Noticias — reclamo familiar",
+      "url": "https://puntonoticias.com/presunta-estafa-por-mas-de-18-millones-de-pesos-veinte-egresados-se-quedaron-sin-su-fiesta-a-horas-del-festejo/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-29T18:18:05-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
