@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-30T21:15:43-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "mario-bravo-homicidio-detenciones-20261230",
+  "titulo": "Crimen de Mario Bravo: dos adolescentes quedaron a disposición de la Justicia",
+  "bajada": "La investigación por el homicidio del trabajador municipal avanzó con la identificación de dos sospechosos y se orienta a un intento de robo.",
+  "categoria": "justicia",
+  "texto": "La investigación por la muerte de Carlos Migliaccio, ocurrida el 29 de diciembre en un cajero de avenida Mario Bravo, registró un avance este miércoles. Dos adolescentes de 15 y 16 años quedaron a disposición judicial tras ser identificados mediante registros de seguridad, según Clarín y TN.\n\nEsta información actualiza la cobertura inicial de Robos MDP: la hipótesis de un ajuste de cuentas perdió sustento frente a la evidencia que apunta a un intento de robo. Clarín informó que los sospechosos se presentaron con asistencia letrada. La intervención del fuero juvenil deberá determinar las responsabilidades individuales. No existe una condena informada.",
+  "fuentes": [
+    {
+      "nombre": "Clarín — avance de la investigación",
+      "url": "https://www.clarin.com/policiales/asesinato-mar-plata-entregaron-adolescentes-mataron-empleado-municipal-robarle-cajero_0_AUwJQZratd.html"
+    },
+    {
+      "nombre": "TN — detenciones",
+      "url": "https://tn.com.ar/policiales/2026/12/30/detuvieron-a-dos-adolescentes-acusados-de-haber-asesinado-a-un-hombre-cuando-sacaba-dinero-de-un-cajero-en-mar-del-plata/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-30T16:10:19-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
