@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2026-12-31T12:19:40-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "mario-bravo-pedido-preventiva-20261231",
+  "titulo": "Crimen de Mario Bravo: la Fiscalía pidió mantener detenidos a los adolescentes",
+  "bajada": "El fuero juvenil deberá resolver el pedido de prisión preventiva en una audiencia prevista para el 4 de enero.",
+  "categoria": "justicia",
+  "texto": "La causa por el homicidio de Carlos Migliaccio, ocurrido el 29 de diciembre en un cajero de avenida Mario Bravo, ingresó en una nueva etapa procesal. Según información judicial publicada por 0223 este jueves, los dos adolescentes investigados ejercieron su derecho a no declarar y permanecen en un centro de régimen cerrado.\n\nLa Fiscalía solicitó la prisión preventiva y la audiencia está prevista para el lunes 4 de enero a las 12:30. El pedido todavía debe ser resuelto por la Justicia juvenil. Esta novedad actualiza la cobertura de las detenciones del 30 de diciembre. La medida solicitada no constituye una condena y el silencio de los imputados no implica reconocimiento de culpabilidad.",
+  "fuentes": [
+    {
+      "nombre": "0223 — actualización judicial del 31 de diciembre",
+      "url": "https://www.0223.com.ar/nota/2026-12-31-9-57-0-crimen-del-trabajador-municipal-los-dos-menores-se-negaron-a-declarar-y-la-fiscalia-pidio-que-sigan-detenidos"
+    },
+    {
+      "nombre": "TN — antecedentes de la investigación",
+      "url": "https://tn.com.ar/policiales/2026/12/30/detuvieron-a-dos-adolescentes-acusados-de-haber-asesinado-a-un-hombre-cuando-sacaba-dinero-de-un-cajero-en-mar-del-plata/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-30T21:15:43-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
