@@ -4,6 +4,48 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2027-01-01T14:14:14-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "playa-grande-muerte-investigacion-20270101",
+  "titulo": "Investigan la muerte de un turista en la costa de Playa Grande",
+  "bajada": "La Justicia dispuso una autopsia tras el hallazgo de un hombre fallecido durante la mañana de Año Nuevo.",
+  "categoria": "ciudad",
+  "texto": "La primera jornada de 2027 comenzó con una intervención de emergencia en el paseo costero de Playa Grande. Un turista fue encontrado sin vida y personal especializado realizó pericias en el sector. Según la cobertura de 0223 y Los Andes, la hipótesis inicial es una caída accidental.\n\nLa fiscalía ordenó una autopsia para esclarecer el fallecimiento. Hasta el momento no se informó evidencia que permita atribuirlo a un delito. El episodio pone de relieve la importancia de extremar las precauciones en sectores costeros elevados.",
+  "fuentes": [
+    {
+      "nombre": "0223",
+      "url": "https://www.0223.com.ar/nota/2027-1-1-11-4-0-el-hombre-que-cayo-de-un-murallon-y-murio-era-un-turista-habia-salido-de-un-boliche-de-playa-grande"
+    },
+    {
+      "nombre": "Los Andes",
+      "url": "https://www.losandes.com.ar/policiales/mar-del-plata-un-turista-murio-caer-un-paredon-playa-grande-n6019932"
+    }
+  ]
+},
+{
+  "fecha": "2027-01-01T14:14:14-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "gaboto-divino-rostro-investigacion-20270101",
+  "titulo": "La Justicia analiza posibles vínculos entre dos entraderas marplatenses",
+  "bajada": "Una nueva línea de investigación relaciona el asalto de Navidad en el Puerto con un episodio de noviembre en Divino Rostro.",
+  "categoria": "justicia",
+  "texto": "La investigación por el robo de una caja fuerte en Gaboto durante Navidad continúa abierta. Infobae informó el 31 de diciembre que tres personas permanecían detenidas y que se buscaba a otros sospechosos. Este 1 de enero, 0223 informó que los investigadores analizan si un vehículo incautado guarda relación con otro asalto, sufrido por una jubilada en Divino Rostro el 7 de noviembre.\n\nLa conexión entre ambos episodios es una hipótesis de investigación, no una responsabilidad acreditada. No se dispone de una versión de las defensas sobre esta nueva línea investigativa.",
+  "fuentes": [
+    {
+      "nombre": "0223 — nueva hipótesis",
+      "url": "https://www.0223.com.ar/nota/2027-1-1-7-58-0-encapuchados-y-con-violencia-como-fue-el-robo-a-una-jubilada-de-81-anos-por-el-que-investigan-a-la-banda-de-la-caja-fuerte"
+    },
+    {
+      "nombre": "Infobae — antecedentes",
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/31/hallaron-nuevas-pistas-por-el-robo-de-una-caja-fuerte-con-10-mil-dolares-en-mar-del-plata-y-buscan-a-seis-sospechosos/"
+    }
+  ]
+},
+{
   "fecha": "2027-01-01T01:18:36-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
