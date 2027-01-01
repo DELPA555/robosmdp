@@ -4,6 +4,31 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2027-01-01T01:18:36-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "los-troncos-robo-auto-vuelco-20261231",
+  "titulo": "Un asalto en Los Troncos terminó con un auto volcado en avenida Paso",
+  "bajada": "El episodio ocurrió el 31 de diciembre y dejó un sospechoso aprehendido, según la cobertura de medios locales.",
+  "categoria": "seguridad",
+  "texto": "La mañana del último día de 2026 estuvo marcada por un nuevo episodio de inseguridad en Los Troncos. Un automóvil sustraído en las inmediaciones de San Lorenzo terminó volcado tras una colisión en el cruce de avenida Paso y Paunero. La cobertura de La Capital y Radio 10 informó la aprehensión de un sospechoso.\n\nLos relatos periodísticos difieren sobre la cantidad de personas involucradas y las características de la víctima, por lo que esos datos permanecen pendientes de confirmación oficial. Horas después, 0223 difundió registros del siniestro. La investigación deberá establecer las responsabilidades correspondientes.",
+  "fuentes": [
+    {
+      "nombre": "0223 — cobertura inicial",
+      "url": "https://www.0223.com.ar/nota/2026-12-31-14-29-0-robo-un-auto-a-punta-de-pistola-en-los-troncos-choco-contra-un-audi-y-volco-en-la-avenida-paso"
+    },
+    {
+      "nombre": "La Capital — información del procedimiento",
+      "url": "https://www.lacapitalmdp.com/asalto-en-un-almacen-de-los-troncos-delincuentes-volcaron-al-huir-y-uno-fue-detenido/"
+    },
+    {
+      "nombre": "Radio 10 — aprehensión",
+      "url": "https://radio10mardelplata.com.ar/robaron-un-auto-a-punta-de-pistola-chocaron-y-volcaron-el-sospechoso-fue-detenido/"
+    }
+  ]
+},
+{
   "fecha": "2026-12-31T12:19:40-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
