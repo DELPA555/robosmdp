@@ -4,6 +4,61 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2027-01-02T06:19:15-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "violencia-ano-nuevo-higa-20270102",
+  "titulo": "Año Nuevo: la guardia del HIGA recibió heridos por distintos ataques",
+  "bajada": "El balance hospitalario difundido el 1 de enero incluye agresiones en Libertad y otros sectores de Mar del Plata.",
+  "categoria": "seguridad",
+  "texto": "Los registros de atención del Hospital Interzonal General de Agudos difundidos por La Capital el 1 de enero reflejan varios ingresos por lesiones violentas durante los festejos. Dos hombres llegaron desde el barrio Libertad con heridas de arma blanca. También hubo pacientes lesionados por disparos y un herido en las inmediaciones de un local nocturno de avenida Juan B. Justo.\n\nLa información disponible no permite establecer si algunos episodios estuvieron relacionados. Tampoco se informó una identificación de los responsables del ataque cercano al boliche. El balance hospitalario no equivale a una estadística definitiva de denuncias policiales.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — balance hospitalario del 1 de enero",
+      "url": "https://www.lacapitalmdp.com/un-hombre-fue-apunalado-durante-una-pelea-a-la-salida-de-un-boliche/"
+    }
+  ]
+},
+{
+  "fecha": "2027-01-02T06:19:15-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "punta-iglesia-fallecimiento-20270102",
+  "titulo": "Punta Iglesia: investigan otro fallecimiento en la costa durante Año Nuevo",
+  "bajada": "Un hombre fue hallado sin vida en el agua el 1 de enero; todavía no se difundieron las causas de su muerte.",
+  "categoria": "ciudad",
+  "texto": "El sector céntrico de Punta Iglesia fue escenario de una intervención de emergencia durante la madrugada del 1 de enero. Según informó 0223, un hombre de 60 años fue encontrado sin vida en el agua y acudieron integrantes del SAME y de Policía Científica.\n\nLa investigación deberá determinar las circunstancias del fallecimiento. Hasta la publicación de la fuente no se habían comunicado conclusiones sobre su origen. Se trata de un episodio distinto del registrado en Playa Grande y no existen elementos públicos suficientes para calificarlo como un delito.",
+  "fuentes": [
+    {
+      "nombre": "0223 — información del 1 de enero",
+      "url": "https://www.0223.com.ar/nota/2027-1-1-10-32-0-hallaron-sin-vida-a-un-hombre-en-la-playa-de-punta-iglesia"
+    }
+  ]
+},
+{
+  "fecha": "2027-01-02T06:19:15-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "id": "transporte-tarifa-reasignacion-20270102",
+  "titulo": "Colectivos: el aumento de enero y la convocatoria para cuatro recorridos",
+  "bajada": "El boleto plano pasará a $2.450 el 15 de enero y el Municipio busca operadores para cuatro líneas.",
+  "categoria": "ciudad",
+  "texto": "El transporte público de General Pueyrredon tendrá un nuevo cuadro tarifario desde el 15 de enero. El pasaje plano subirá $528, de $1.922 a $2.450, un incremento del 27,47%. La Capital identifica el decreto 2538/2026 como respaldo de la medida.\n\nEn paralelo, según BACAP, el decreto 2536/2026 abrió una convocatoria para reasignar las líneas 541, 562, 571 y 573 ante dificultades para renovar las flotas. La convocatoria no implica por sí misma que los recorridos desaparezcan. Para los usuarios, el seguimiento deberá centrarse en la continuidad de las frecuencias y en las condiciones de prestación.",
+  "fuentes": [
+    {
+      "nombre": "La Capital — cuadro tarifario",
+      "url": "https://www.lacapitalmdp.com/el-boleto-aumentara-a-2-450-desde-el-15-de-enero-cuanto-costara-ir-a-batan-sierras-y-chapadmalal/"
+    },
+    {
+      "nombre": "BACAP — convocatoria y decretos",
+      "url": "https://bacap.com.ar/2026/12/31/montenegro-les-quita-cuatro-lineas-de-colectivos-a-dos-empresas-y-aumenta-el-boleto-a-2-450/"
+    }
+  ]
+},
+{
   "fecha": "2027-01-01T14:14:14-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
