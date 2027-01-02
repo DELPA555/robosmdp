@@ -4,6 +4,27 @@
    No modificar ARCHIVO en noticias-data.mjs al agregar notas diarias. */
 export const AUTOMATICAS = [
 {
+  "fecha": "2027-01-02T09:14:11-03:00",
+  "autor": "Redacción Robos MDP",
+  "arte": "ciudad",
+  "imagen": "",
+  "categoria": "justicia",
+  "id": "punta-mogotes-egresados-mediacion-20270102",
+  "titulo": "Fiesta de egresados suspendida: el reclamo de las familias llega a mediación",
+  "bajada": "La organizadora compareció ante el Ministerio Público Fiscal y su defensa negó que exista un delito.",
+  "texto": "El conflicto por la celebración suspendida en Punta Mogotes abrió una nueva etapa judicial. Según informó 0223 el 1 de enero, la primera audiencia de mediación se realizó y continuará la semana próxima. Las familias habían reclamado la devolución de más de 18 millones de pesos por las entradas abonadas.\n\nLa defensa de la organizadora comunicó su voluntad de buscar un acuerdo y rechazó la calificación penal del hecho. La mediación no implica que se haya acreditado una estafa ni que se haya resuelto el reclamo económico. Esta nota actualiza la denuncia publicada anteriormente por Robos MDP.",
+  "fuentes": [
+    {
+      "nombre": "0223 — actualización del 1 de enero",
+      "url": "https://www.0223.com.ar/nota/2027-1-1-16-34-0-la-organizadora-de-la-fiesta-de-egresados-cancelada-a-ultimo-momento-se-presento-en-la-justicia-lo-lamento-profundamente"
+    },
+    {
+      "nombre": "0223 — antecedentes del 29 de diciembre",
+      "url": "https://www.0223.com.ar/nota/2026-12-29-20-48-0-cancelaron-una-fiesta-de-egresados-a-ultimo-momento-y-denuncian-una-estafa-por-mas-de-18-millones"
+    }
+  ]
+},
+{
   "fecha": "2027-01-02T06:19:15-03:00",
   "autor": "Redacción Robos MDP",
   "arte": "ciudad",
